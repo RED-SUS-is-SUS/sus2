@@ -2,7 +2,7 @@
 
 ## Current build status
 
-This repository contains the source implementation and resources. The McDonald's Litematic conversion and Java structure-reader path have been tested independently, and the YAML files have been parsed successfully. **The full Gradle/Paper build and in-server integration tests have not been run in this environment**, because it does not have JDK 25, Gradle 9.2.1, or the Paper API artifact installed and cannot download dependencies. No compiled JAR is included. ItemsAdder is an optional soft dependency; see `itemsadder-content/ITEMSADDER_RESOURCEPACK_REPORT.md` for the custom-content package and remaining artist asset work. Treat the Paper-facing Java as source pending a real Paper 26.1.2 build and server test; do not install it until `gradle clean build` succeeds.
+This repository contains the source implementation and resources. The McDonald's Litematic conversion and Java structure-reader path have been tested independently, and the YAML files have been parsed successfully. **The full Gradle/Paper build and in-server integration tests have not been run in this environment**, because it does not have JDK 25, Gradle 9.2.1, or the Paper API artifact installed and cannot download dependencies. No compiled JAR is included. ItemsAdder is an optional soft dependency; see `itemsadder-content/ITEMSADDER_RESOURCEPACK_REPORT.md` for the custom-content package and remaining artist asset work. Treat the Paper-facing Java as source pending a real Paper 26.2 build and server test; do not install it until `gradle clean build` succeeds.
 
 This folder contains the **Java source project** for a Paper plugin. It implements the uploaded McDonald's Litematic as a naturally selected Ancient City structure, the restaurant burger encounter with Luke's Mom, custom foods and recipes, and persistent player travel between two separately saved Paper worlds. Poisonous Potato Isles now uses a custom floating-island generator, five region identities, Potato vegetation, landmarks, creatures, the Mega Spud encounter and a pedestal-activated portal loop. The Sift is a Paper adaptation inspired by Mielon's The Sift 2.0: procedural surface/cave regions, Siftslate and Soulshale block analogues, Ichor, tides, landmarks, Sculkers' Lair, Sifters, Blubs, Nuzzles, Slabbers, Singers, Echo Golems, Dark Sniffers and the Monarch encounter.
 
@@ -10,9 +10,9 @@ This folder contains the **Java source project** for a Paper plugin. It implemen
 
 | Component | Pinned version |
 |---|---|
-| Minecraft | 26.1.2 |
-| Server | Paper 26.1.2 |
-| Paper API dependency | `io.papermc.paper:paper-api:26.1.2.build.74-stable` |
+| Minecraft | 26.2 |
+| Server | Paper 26.2 |
+| Paper API dependency | `io.papermc.paper:paper-api:26.2.build.135-stable` |
 | Java toolchain / runtime | Java 25 |
 | Java bytecode release | 25 |
 | Gradle | 9.2.1 |
@@ -23,9 +23,9 @@ The plugin uses `plugin.yml` and stable Bukkit/Paper APIs; it does not import NM
 Paper API references:
 
 - [Paper project setup](https://docs.papermc.io/paper/dev/project-setup/)
-- [AsyncStructureSpawnEvent](https://jd.papermc.io/paper/26.1.2/org/bukkit/event/world/AsyncStructureSpawnEvent.html)
-- [GeneratedStructure and its bounding box](https://jd.papermc.io/paper/26.1.2/org/bukkit/generator/structure/GeneratedStructure.html)
-- [Chunk#getStructures](https://jd.papermc.io/paper/26.1.2/org/bukkit/Chunk.html)
+- [AsyncStructureSpawnEvent](https://jd.papermc.io/paper/26.2/org/bukkit/event/world/AsyncStructureSpawnEvent.html)
+- [GeneratedStructure and its bounding box](https://jd.papermc.io/paper/26.2/org/bukkit/generator/structure/GeneratedStructure.html)
+- [Chunk#getStructures](https://jd.papermc.io/paper/26.2/org/bukkit/Chunk.html)
 
 ## 2. McDonald's structure placement
 
@@ -279,7 +279,7 @@ Validation prevents either adventure world from sharing a world name with the Ov
 
 ## 8. Resource pack
 
-A resource-pack starter is included separately as `PoisonousPotato-MielonSift-ResourcePack-Starter.zip`; the source tree also contains `resource-pack-starter/` and the detailed `RESOURCE_PACK_REQUIREMENTS.md` checklist. It targets Minecraft Java 26.1.2 resource-pack format 84.0. The starter has item-model selectors for the Sift and Poisonous Potato Isles, currently inheriting vanilla models; it does not contain finished artwork, custom block states, mob geometry, animations, or original audio.
+A resource-pack starter is included separately as `PoisonousPotato-MielonSift-ResourcePack-Starter.zip`; the source tree also contains `resource-pack-starter/` and the detailed `RESOURCE_PACK_REQUIREMENTS.md` checklist. It targets Minecraft Java 26.2 resource-pack format 88.0. The starter has item-model selectors for the Sift and Poisonous Potato Isles, currently inheriting vanilla models; it does not contain finished artwork, custom block states, mob geometry, animations, or original audio.
 
 To enable those starter item models, install the resource pack on clients, set `resource-pack.apply-item-models: true` in `plugins/PoisonousPotato/config.yml`, restart the server, and reissue plugin-created items. Existing items need to be reissued to receive the `item_model` component. See `RESOURCE_PACK_REQUIREMENTS.md` for the exact art/audio asset list and technical boundaries.
 
@@ -299,7 +299,7 @@ The plugin JAR will be written to:
 build/libs/PoisonousPotato-1.7.0.jar
 ```
 
-Put that JAR in the `plugins/` directory of a Paper 26.1.2 server running Java 25 and restart the server. Back up the world folders first. Do not use `/reload` to replace the plugin; use a full server restart.
+Put that JAR in the `plugins/` directory of a Paper 26.2 server running Java 25 and restart the server. Back up the world folders first. Do not use `/reload` to replace the plugin; use a full server restart.
 
 Verify that the bundled Litematic and runtime resource match:
 
@@ -320,7 +320,7 @@ The converter uses only Python's standard library. Python is not needed by the s
 ## 10. Test checklist
 
 1. **Build:** run `gradle clean build`; confirm `build/libs/PoisonousPotato-1.7.0.jar` is created.
-2. **Clean startup:** start Paper 26.1.2 on Java 25; check that the plugin enables, creates both world folders, and logs the restaurant resource as 32×12×38 / palette 54 / 8 signs / 29 decorations.
+2. **Clean startup:** start Paper 26.2 on Java 25; check that the plugin enables, creates both world folders, and logs the restaurant resource as 32×12×38 / palette 54 / 8 signs / 29 decorations.
 3. **Existing-city discovery:** visit or load a saved Ancient City in the configured Overworld within 5,000 blocks of spawn, then run `/pp scan` if needed. Verify the plugin discovers it without force-generating chunks. For a fresh world, the plugin discovers cities as normal world generation reaches them.
 4. **Natural discovery:** generate a new Ancient City after enabling the plugin. Check the log and wait for batched placement to finish.
 5. **Location rules:** confirm the restaurant is inside the selected city's bounding box, is fully below Y=0, and has not appeared in the Nether, End, Potato Isles, The Sift, or beyond the spawn radius.

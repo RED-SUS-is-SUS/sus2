@@ -1,7 +1,7 @@
 name: PoisonousPotato
 version: '${version}'
 main: dev.potatodimensions.PoisonousPotatoPlugin
-api-version: '26.1.2'
+api-version: '26.2'
 softdepend: [ItemsAdder]
 authors: [OpenAI]
 description: Floating-island Poisonous Potato Isles, Mielon's The Sift adaptation, Ancient City McDonald's structures, and Luke's Mom encounter.

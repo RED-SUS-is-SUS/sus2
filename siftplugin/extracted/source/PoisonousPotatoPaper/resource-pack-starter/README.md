@@ -1,6 +1,6 @@
 # PoisonousPotato — The Sift Resource Pack Starter
 
-Target: **Minecraft Java 26.1.2**, resource-pack format **84.0**.
+Target: **Minecraft Java 26.2**, resource-pack format **88.0**.
 
 This is a model scaffold, not finished original artwork. It contains the Sift and Poisonous Potato Isles item selectors and model JSON files (140 selector/model pairs total). Each Potato Isles model currently inherits an available vanilla texture so the pack can be loaded before custom art exists.
 

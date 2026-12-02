@@ -1,5 +1,5 @@
 PoisonousPotato Sift data pack
-Minecraft Java 26.1.2 / data pack format 101.1
+Minecraft Java 26.2 / data pack format 107.1
 
 The plugin copies this pack to the primary world's datapacks folder.
 On first install, restart the server, then run:

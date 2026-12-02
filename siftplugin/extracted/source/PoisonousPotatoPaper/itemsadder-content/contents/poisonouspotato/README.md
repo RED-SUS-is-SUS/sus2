@@ -4,7 +4,7 @@ This is the ItemsAdder content package for PoisonousPotato Paper 1.7.0. It defin
 
 ## Install
 
-1. Install an ItemsAdder 4 release whose compatibility list explicitly includes your exact Paper/Minecraft build. This source project targets Paper 26.1.2 and Java 25. The five `ENTITY` block definitions require ItemsAdder 4.0.18+ and Minecraft 1.21.4+ on both server and client.
+1. Install an ItemsAdder 4 release whose compatibility list explicitly includes your exact Paper/Minecraft build. This source project targets Paper 26.2 (Paper API `26.2.build.135-stable`) and Java 25. Confirm your installed ItemsAdder release explicitly supports this exact Paper/Minecraft build; the five `ENTITY` block definitions also require ItemsAdder 4.0.18+ and Minecraft 1.21.4+ on both server and client.
 2. Stop the server and back up `plugins/ItemsAdder/contents/`, `plugins/PoisonousPotato/`, `world_potato/`, and `world_the_sift/`.
 3. Copy this folder (`poisonouspotato/`) into `plugins/ItemsAdder/contents/`. The final path must be `plugins/ItemsAdder/contents/poisonouspotato/configs/items.yml`.
 4. Start the server, run `/iareload`, then `/iazip`. Configure ItemsAdder's pack delivery/hosting and ensure players accept the pack.

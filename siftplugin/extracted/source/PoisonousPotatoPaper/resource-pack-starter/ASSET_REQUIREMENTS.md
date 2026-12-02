@@ -1,6 +1,6 @@
 # Resource pack requirements — PoisonousPotato / Mielon's The Sift
 
-The project includes `resource-pack-starter/` and a separate starter ZIP. It targets **Minecraft Java 26.1.2, resource-pack format 84.0**. The scaffold is valid but intentionally uses vanilla fallback models: it has model/item JSON definitions, not finished artwork.
+The project includes `resource-pack-starter/` and a separate starter ZIP. It targets **Minecraft Java 26.2, resource-pack format 88.0**. The scaffold is valid but intentionally uses vanilla fallback models: it has model/item JSON definitions, not finished artwork.
 
 ## What is needed from the art side
 

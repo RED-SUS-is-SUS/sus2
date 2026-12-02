@@ -1,0 +1,75 @@
+name: Import source and upgrade Paper plugin to Minecraft 26.2
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  import-and-upgrade:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out sus2
+        uses: actions/checkout@v4
+        with:
+          path: destination
+          persist-credentials: false
+
+      - name: Check source access token
+        env:
+          SOURCE_REPO_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
+        run: |
+          if [ -z "$SOURCE_REPO_TOKEN" ]; then
+            echo "::error::Add a fine-grained GitHub token as the sus2 Actions secret SOURCE_REPO_TOKEN. It needs Contents: read access to RED-SUS-is-SUS/sus."
+            exit 1
+          fi
+
+      - name: Clone the original repository
+        env:
+          SOURCE_REPO_TOKEN: ${{ secrets.SOURCE_REPO_TOKEN }}
+        run: |
+          git clone --branch main "https://x-access-token:${SOURCE_REPO_TOKEN}@github.com/RED-SUS-is-SUS/sus.git" source
+          git -C source remote set-url origin https://github.com/RED-SUS-is-SUS/sus.git
+
+      - name: Apply the verified Minecraft 26.2 patch
+        run: |
+          base64 --decode destination/patches/PoisonousPotatoPaper-26.2.patch.gz.b64 | gzip -d > /tmp/PoisonousPotatoPaper-26.2.patch
+          git -C source apply --check /tmp/PoisonousPotatoPaper-26.2.patch
+          git -C source apply /tmp/PoisonousPotatoPaper-26.2.patch
+
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+
+          root = Path("source/siftplugin/extracted/source/PoisonousPotatoPaper")
+          build = (root / "build.gradle.kts").read_text(encoding="utf-8")
+          plugin = (root / "src/main/resources/plugin.yml").read_text(encoding="utf-8")
+          assert "paper-api:26.2.build.135-stable" in build
+          assert "api-version: '26.2'" in plugin
+
+          resource = json.loads((root / "resource-pack-starter/pack.mcmeta").read_text(encoding="utf-8"))
+          datapack = json.loads((root / "src/main/resources/sift_datapack/pack.mcmeta").read_text(encoding="utf-8"))
+          assert resource["pack"]["min_format"] == [88, 0]
+          assert resource["pack"]["max_format"] == [88, 0]
+          assert datapack["pack"]["min_format"] == [107, 1]
+          assert datapack["pack"]["max_format"] == [107, 1]
+          print("Minecraft 26.2 metadata checks passed.")
+          PY
+
+      - name: Keep the import workflow and repository instructions
+        run: |
+          mkdir -p source/.github/workflows
+          cp destination/.github/workflows/import-and-upgrade.yml source/.github/workflows/import-and-upgrade.yml
+          cp destination/README.md source/README.md
+
+      - name: Commit and publish the copied repository
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git -C source config user.name "github-actions[bot]"
+          git -C source config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git -C source add -A
+          git -C source commit -m "Copy sus and upgrade Paper plugin to Minecraft 26.2"
+          git -C source remote add destination "https://x-access-token:${GITHUB_TOKEN}@github.com/RED-SUS-is-SUS/sus2.git"
+          git -C source push --force destination HEAD:main

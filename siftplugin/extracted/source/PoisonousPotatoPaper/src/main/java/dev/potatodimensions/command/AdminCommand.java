@@ -86,7 +86,7 @@ public final class AdminCommand implements CommandExecutor, TabCompleter {
 
     private void sendStatus(CommandSender sender) {
         World overworld = Bukkit.getWorld(plugin.getConfig().getString("mcdonalds.overworld-name", "world"));
-        sender.sendMessage(Component.text("PoisonousPotato " + plugin.getDescription().getVersion() + " | Paper 26.1.2 | Java 25 target"));
+        sender.sendMessage(Component.text("PoisonousPotato " + plugin.getDescription().getVersion() + " | Paper 26.2 | Java 25 target"));
         sender.sendMessage(Component.text("McDonald's sites: " + plugin.sites().activeCount() + "/3"));
         sender.sendMessage(Component.text("Overworld listener: " + (overworld == null ? "configured world missing" : "active in " + overworld.getName())));
         sender.sendMessage(Component.text("Potato Isles: " + loaded(plugin.dimensions().get("potato"))

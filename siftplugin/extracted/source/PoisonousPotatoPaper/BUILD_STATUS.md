@@ -46,7 +46,7 @@ This is a source update that adds the Poisonous Potato Isles world implementatio
 
 - Full Gradle/Paper compilation and a live Minecraft server test have **not** been completed. This environment has Java 21, while the project targets Java 25, no Gradle 9.2.1 installation/wrapper and no cached Paper API dependency. No compiled JAR is included. ItemsAdder is an optional soft dependency; see `itemsadder-content/ITEMSADDER_RESOURCEPACK_REPORT.md` for the custom-content package and remaining artist asset work.
 - New world generation affects new chunks only. For a fully fresh Potato Isles map, stop the server and back up/rename `world_potato` before starting 1.7.0. The plugin does not delete old world data.
-- Portal activation, asynchronous destination loading, chunk event timing, custom structure placement, mob AI and persisted progress need live Paper 26.1.2 testing.
+- Portal activation, asynchronous destination loading, chunk event timing, custom structure placement, mob AI and persisted progress need live Paper 26.2 testing.
 
 ## Important adaptation limits
 
@@ -54,8 +54,8 @@ This is a **Paper plugin adaptation** of the snapshot's Poisonous Potato dimensi
 
 ## Build target
 
-- Minecraft/Paper: 26.1.2
-- Paper API: `io.papermc.paper:paper-api:26.1.2.build.74-stable`
+- Minecraft/Paper: 26.2
+- Paper API: `io.papermc.paper:paper-api:26.2.build.135-stable`
 - Java toolchain/runtime: 25
 - Gradle: 9.2.1
 - Plugin version: 1.7.0

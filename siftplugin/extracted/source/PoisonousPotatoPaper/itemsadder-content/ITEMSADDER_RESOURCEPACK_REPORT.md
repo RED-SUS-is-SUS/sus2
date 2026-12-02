@@ -130,7 +130,7 @@ ItemsAdder makes models, textures, sounds and custom block/entity visuals availa
 
 ## 8. Installation checklist
 
-1. Confirm an ItemsAdder version whose official compatibility information includes your exact Paper/Minecraft build. The project targets Paper 26.1.2 and Java 25. Current support information shows the 26.1.2 compatibility work was assigned to ItemsAdder 4.0.17; the `ENTITY` block configs in this pack specifically need 4.0.18+. [ItemsAdder compatibility and block documentation](https://wiki.itemsadder.com/)
+1. Confirm an ItemsAdder version whose official compatibility information explicitly includes Paper/Minecraft 26.2 and your exact Paper build. This project targets Paper 26.2 API build 135 and Java 25. The older 26.1.2 compatibility notes for ItemsAdder 4.0.17 do not establish 26.2 compatibility; the `ENTITY` block configs in this pack additionally require ItemsAdder 4.0.18+. Verify both requirements with the current ItemsAdder release notes before deployment. [ItemsAdder compatibility and block documentation](https://wiki.itemsadder.com/)
 2. Stop the server and back up ItemsAdder contents, plugin data and both adventure worlds.
 3. Extract `contents/poisonouspotato/` into `plugins/ItemsAdder/contents/` so `configs/items.yml` lands in the correct directory.
 4. Start the server; run `/iareload`, then `/iazip`; configure ItemsAdder pack hosting/delivery and ensure the client accepts the pack.
@@ -140,4 +140,4 @@ ItemsAdder makes models, textures, sounds and custom block/entity visuals availa
 
 ## 9. Build and test limitations
 
-The plugin targets Paper/Minecraft 26.1.2 and Java 25. This work environment only provides Java 21 and does not have Gradle 9.2.1, the Paper API artifact or an ItemsAdder JAR installed. YAML/JSON/texture-path and source syntax checks can be run, but a full Java/Paper compile, ItemsAdder API runtime test and live Minecraft client pack test cannot be claimed here. No compiled plugin JAR is included.
+The plugin targets Paper/Minecraft 26.2 (Paper API `26.2.build.135-stable`) and Java 25. This work environment only provides Java 21 and does not have Gradle 9.2.1, the Paper API artifact or an ItemsAdder JAR installed. YAML/JSON/texture-path and source syntax checks can be run, but a full Java/Paper compile, ItemsAdder API runtime test and live Minecraft client pack test cannot be claimed here. No compiled plugin JAR is included.

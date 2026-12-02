@@ -1,12 +1,12 @@
 {
   "pack": {
-    "description": "PoisonousPotato / Mielon Sift item model starter pack (Minecraft 26.1.2)",
+    "description": "PoisonousPotato / Mielon Sift item model starter pack (Minecraft 26.2)",
     "min_format": [
-      84,
+      88,
       0
     ],
     "max_format": [
-      84,
+      88,
       0
     ]
   }
