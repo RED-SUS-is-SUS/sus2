@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/button",
+  "textures": {
+    "texture": "reimaginingpotatoes:block/potato_planks"
+  }
+}

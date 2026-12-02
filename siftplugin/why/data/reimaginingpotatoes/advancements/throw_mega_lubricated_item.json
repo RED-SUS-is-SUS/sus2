@@ -1,0 +1,32 @@
+{
+  "parent": "reimaginingpotatoes:throw_lubricated_item",
+  "criteria": {
+    "throw_mega_lubricated_item": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:throw_lubricated_x10"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.mega_lubricate_whee.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "minecraft:ice",
+      "nbt": "{Enchantments:[{}]}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.mega_lubricate_whee.title"
+    }
+  },
+  "requirements": [
+    [
+      "throw_mega_lubricated_item"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

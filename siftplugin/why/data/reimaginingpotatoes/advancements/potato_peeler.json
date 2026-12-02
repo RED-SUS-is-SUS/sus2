@@ -1,0 +1,40 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "potato_peeler": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:potato_peeler"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.potato_peeler.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_peeler",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.potato_peeler.title"
+    }
+  },
+  "requirements": [
+    [
+      "potato_peeler"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

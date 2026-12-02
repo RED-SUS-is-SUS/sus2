@@ -1,0 +1,32 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "rumble_plant": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:rumble_plant"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.rumbled.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_potato_plant",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": false,
+    "title": {
+      "translate": "advancements.potato.rumbled.title"
+    }
+  },
+  "requirements": [
+    [
+      "rumble_plant"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

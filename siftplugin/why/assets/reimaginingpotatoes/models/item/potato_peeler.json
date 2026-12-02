@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/handheld",
+  "textures": {
+    "layer0": "reimaginingpotatoes:item/potato_peeler"
+  }
+}

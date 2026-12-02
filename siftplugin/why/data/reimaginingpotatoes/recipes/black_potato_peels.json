@@ -1,0 +1,62 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    [
+      {
+        "item": "reimaginingpotatoes:potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:orange_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:magenta_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:light_blue_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:yellow_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:lime_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:pink_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:gray_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:light_gray_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:cyan_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:purple_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:blue_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:brown_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:green_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:red_potato_peels"
+      },
+      {
+        "item": "reimaginingpotatoes:black_potato_peels"
+      }
+    ],
+    {
+      "item": "minecraft:black_dye"
+    }
+  ],
+  "result": {
+    "item": "reimaginingpotatoes:black_potato_peels"
+  }
+}

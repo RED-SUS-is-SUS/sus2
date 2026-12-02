@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "key": {
+    "#": {
+      "item": "reimaginingpotatoes:corrupted_potato_peels"
+    }
+  },
+  "pattern": [
+    "###",
+    "###",
+    "###"
+  ],
+  "result": {
+    "item": "reimaginingpotatoes:corrupted_potato_peels_block"
+  },
+  "show_notification": true
+}

@@ -1,0 +1,1839 @@
+{
+  "meta": {
+    "format_version": "4.5",
+    "model_format": "free",
+    "box_uv": false
+  },
+  "name": "poisonous_potato_zombie",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "textures": [
+    {
+      "id": "0",
+      "name": "poisonous_potato_zombie.png",
+      "path": "",
+      "source": "",
+      "render_mode": "default",
+      "render_sides": "auto",
+      "frame_time": 1,
+      "frame_interpolate": false,
+      "visible": true,
+      "internal": true,
+      "saved": true,
+      "uuid": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "outliner": [
+    {
+      "uuid": "00000028-0000-0000-0000-000000000028",
+      "name": "head",
+      "origin": [
+        0,
+        32,
+        0
+      ],
+      "children": [
+        "00000022-0000-0000-0000-000000000022"
+      ]
+    },
+    {
+      "uuid": "00000029-0000-0000-0000-000000000029",
+      "name": "body",
+      "origin": [
+        0,
+        24,
+        0
+      ],
+      "children": [
+        "00000023-0000-0000-0000-000000000023"
+      ]
+    },
+    {
+      "uuid": "0000002a-0000-0000-0000-00000000002a",
+      "name": "arm_l",
+      "origin": [
+        4,
+        22,
+        0
+      ],
+      "children": [
+        "00000024-0000-0000-0000-000000000024"
+      ]
+    },
+    {
+      "uuid": "0000002b-0000-0000-0000-00000000002b",
+      "name": "arm_r",
+      "origin": [
+        -4,
+        22,
+        0
+      ],
+      "children": [
+        "00000025-0000-0000-0000-000000000025"
+      ]
+    },
+    {
+      "uuid": "0000002c-0000-0000-0000-00000000002c",
+      "name": "leg_l",
+      "origin": [
+        2,
+        12,
+        0
+      ],
+      "children": [
+        "00000026-0000-0000-0000-000000000026"
+      ]
+    },
+    {
+      "uuid": "0000002d-0000-0000-0000-00000000002d",
+      "name": "leg_r",
+      "origin": [
+        -2,
+        12,
+        0
+      ],
+      "children": [
+        "00000027-0000-0000-0000-000000000027"
+      ]
+    }
+  ],
+  "elements": [
+    {
+      "uuid": "00000022-0000-0000-0000-000000000022",
+      "name": "head",
+      "type": "cube",
+      "from": [
+        -4,
+        24,
+        -4
+      ],
+      "to": [
+        4,
+        32,
+        4
+      ],
+      "origin": [
+        0.0,
+        28.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8,
+            8,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            16,
+            8,
+            24,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            8,
+            8,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            24,
+            8,
+            32,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            8,
+            0,
+            16,
+            8
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            16,
+            0,
+            24,
+            8
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "uuid": "00000023-0000-0000-0000-000000000023",
+      "name": "body",
+      "type": "cube",
+      "from": [
+        -4,
+        12,
+        -2
+      ],
+      "to": [
+        4,
+        24,
+        2
+      ],
+      "origin": [
+        0.0,
+        18.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            20,
+            20,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            28,
+            20,
+            32,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            20,
+            28,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            32,
+            20,
+            36,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            8,
+            28,
+            20
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            28,
+            8,
+            36,
+            20
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "uuid": "00000024-0000-0000-0000-000000000024",
+      "name": "arm_l",
+      "type": "cube",
+      "from": [
+        4,
+        12,
+        -2
+      ],
+      "to": [
+        8,
+        24,
+        2
+      ],
+      "origin": [
+        6.0,
+        18.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            32,
+            52,
+            36,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            40,
+            52,
+            44,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            36,
+            52,
+            40,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            44,
+            52,
+            48,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            36,
+            40,
+            40,
+            52
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            40,
+            40,
+            44,
+            52
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "uuid": "00000025-0000-0000-0000-000000000025",
+      "name": "arm_r",
+      "type": "cube",
+      "from": [
+        -8,
+        12,
+        -2
+      ],
+      "to": [
+        -4,
+        24,
+        2
+      ],
+      "origin": [
+        -6.0,
+        18.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            40,
+            16,
+            44,
+            28
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            48,
+            16,
+            52,
+            28
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            44,
+            16,
+            48,
+            28
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            52,
+            16,
+            56,
+            28
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            44,
+            4,
+            48,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            48,
+            4,
+            52,
+            16
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "uuid": "00000026-0000-0000-0000-000000000026",
+      "name": "leg_l",
+      "type": "cube",
+      "from": [
+        0,
+        0,
+        -2
+      ],
+      "to": [
+        4,
+        12,
+        2
+      ],
+      "origin": [
+        2.0,
+        6.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            20,
+            4,
+            32
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            8,
+            20,
+            12,
+            32
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            4,
+            20,
+            8,
+            32
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            12,
+            20,
+            16,
+            32
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            4,
+            8,
+            8,
+            20
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            8,
+            8,
+            12,
+            20
+          ],
+          "texture": 0
+        }
+      }
+    },
+    {
+      "uuid": "00000027-0000-0000-0000-000000000027",
+      "name": "leg_r",
+      "type": "cube",
+      "from": [
+        -4,
+        0,
+        -2
+      ],
+      "to": [
+        0,
+        12,
+        2
+      ],
+      "origin": [
+        -2.0,
+        6.0,
+        0.0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            16,
+            52,
+            20,
+            64
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            24,
+            52,
+            28,
+            64
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            20,
+            52,
+            24,
+            64
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            28,
+            52,
+            32,
+            64
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            20,
+            40,
+            24,
+            52
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            24,
+            40,
+            28,
+            52
+          ],
+          "texture": 0
+        }
+      }
+    }
+  ],
+  "animations": [
+    {
+      "uuid": "00000031-0000-0000-0000-000000000031",
+      "name": "idle",
+      "loop": "loop",
+      "length": 1.0,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "bones": {
+        "head": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000002e-0000-0000-0000-00000000002e"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "3",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000002f-0000-0000-0000-00000000002f"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000030-0000-0000-0000-000000000030"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "00000046-0000-0000-0000-000000000046",
+      "name": "walk",
+      "loop": "loop",
+      "length": 1.0,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "bones": {
+        "arm_l": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000032-0000-0000-0000-000000000032"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.25,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000033-0000-0000-0000-000000000033"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000034-0000-0000-0000-000000000034"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.75,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000035-0000-0000-0000-000000000035"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000036-0000-0000-0000-000000000036"
+            }
+          ]
+        },
+        "arm_r": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000037-0000-0000-0000-000000000037"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.25,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000038-0000-0000-0000-000000000038"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000039-0000-0000-0000-000000000039"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.75,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003a-0000-0000-0000-00000000003a"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "45",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003b-0000-0000-0000-00000000003b"
+            }
+          ]
+        },
+        "leg_l": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003c-0000-0000-0000-00000000003c"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.25,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003d-0000-0000-0000-00000000003d"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003e-0000-0000-0000-00000000003e"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.75,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000003f-0000-0000-0000-00000000003f"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000040-0000-0000-0000-000000000040"
+            }
+          ]
+        },
+        "leg_r": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000041-0000-0000-0000-000000000041"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.25,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000042-0000-0000-0000-000000000042"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000043-0000-0000-0000-000000000043"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.75,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000044-0000-0000-0000-000000000044"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": "-35",
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000045-0000-0000-0000-000000000045"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "0000004b-0000-0000-0000-00000000004b",
+      "name": "attack",
+      "loop": "once",
+      "length": 0.5,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "bones": {
+        "arm_r": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000047-0000-0000-0000-000000000047"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": -60,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.1,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000048-0000-0000-0000-000000000048"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 30,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.3,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000049-0000-0000-0000-000000000049"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000004a-0000-0000-0000-00000000004a"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "0000004f-0000-0000-0000-00000000004f",
+      "name": "hurt",
+      "loop": "once",
+      "length": 0.3,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "bones": {
+        "body": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000004c-0000-0000-0000-00000000004c"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": -20,
+                  "y": 5,
+                  "z": 0
+                }
+              ],
+              "time": 0.1,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000004d-0000-0000-0000-00000000004d"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.3,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "0000004e-0000-0000-0000-00000000004e"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "uuid": "00000053-0000-0000-0000-000000000053",
+      "name": "death",
+      "loop": "once",
+      "length": 1.0,
+      "anim_time_update": "",
+      "blend_weight": "",
+      "start_delay": "",
+      "loop_delay": "",
+      "bones": {
+        "body": {
+          "rotation": [
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 0,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000050-0000-0000-0000-000000000050"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 90,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 0.5,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000051-0000-0000-0000-000000000051"
+            },
+            {
+              "channel": "rotation",
+              "data_points": [
+                {
+                  "x": 90,
+                  "y": 0,
+                  "z": 0
+                }
+              ],
+              "time": 1.0,
+              "color": -1,
+              "bezier_linked": true,
+              "bezier_left_time": [
+                -0.1,
+                0,
+                0
+              ],
+              "bezier_left_value": [
+                0,
+                0,
+                0
+              ],
+              "bezier_right_time": [
+                0.1,
+                0,
+                0
+              ],
+              "bezier_right_value": [
+                0,
+                0,
+                0
+              ],
+              "interpolation": "catmullrom",
+              "uuid": "00000052-0000-0000-0000-000000000052"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

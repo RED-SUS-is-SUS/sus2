@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/door_top_right",
+  "textures": {
+    "bottom": "reimaginingpotatoes:block/potato_door_bottom",
+    "top": "reimaginingpotatoes:block/potato_door_top"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "parent": "poisonouspotato:the_sift/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:leather_helmet"
+    },
+    "title": {
+      "text": "Among the Sifters"
+    },
+    "description": {
+      "text": "Wear a Sifter Cap near a Sifter."
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

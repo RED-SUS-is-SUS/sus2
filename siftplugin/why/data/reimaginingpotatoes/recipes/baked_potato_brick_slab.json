@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "#": {
+      "item": "reimaginingpotatoes:baked_potato_bricks"
+    }
+  },
+  "pattern": [
+    "###"
+  ],
+  "result": {
+    "count": 6,
+    "item": "reimaginingpotatoes:baked_potato_brick_slab"
+  },
+  "show_notification": true
+}

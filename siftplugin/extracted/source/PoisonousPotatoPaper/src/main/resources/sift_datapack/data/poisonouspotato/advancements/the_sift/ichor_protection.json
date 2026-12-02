@@ -1,0 +1,22 @@
+{
+  "parent": "poisonouspotato:the_sift/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:honey_bottle"
+    },
+    "title": {
+      "text": "Ichorproof"
+    },
+    "description": {
+      "text": "Use Soul Absorption to withstand Ichor."
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

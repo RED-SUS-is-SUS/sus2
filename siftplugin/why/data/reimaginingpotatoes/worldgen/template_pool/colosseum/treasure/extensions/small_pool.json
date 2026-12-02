@@ -1,0 +1,68 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/empty",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/fire_room",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/empty",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/small_bridge_0",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/small_bridge_1",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/small_bridge_2",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/extensions/small_bridge_3",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

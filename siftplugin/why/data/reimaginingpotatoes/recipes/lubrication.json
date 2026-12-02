@@ -1,0 +1,9 @@
+{
+  "type": "reimaginingpotatoes:potato_refinery",
+  "operation": "lubrication",
+  "refinery_time": 20,
+  "input_1":{
+    "id": "reimaginingpotatoes:potato_oil",
+    "count": 1
+  }
+}

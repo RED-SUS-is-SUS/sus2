@@ -1,0 +1,22 @@
+{
+  "parent": "poisonouspotato:the_sift/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:sculk_catalyst"
+    },
+    "title": {
+      "text": "Below the Surface"
+    },
+    "description": {
+      "text": "Discover the buried Sculkers' Lair."
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "goal"
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

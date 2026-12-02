@@ -1,0 +1,24 @@
+{
+  "variants": {
+    "snowy=false": [
+      {
+        "model": "reimaginingpotatoes:block/peelgrass_block"
+      },
+      {
+        "model": "reimaginingpotatoes:block/peelgrass_block",
+        "y": 90
+      },
+      {
+        "model": "reimaginingpotatoes:block/peelgrass_block",
+        "y": 180
+      },
+      {
+        "model": "reimaginingpotatoes:block/peelgrass_block",
+        "y": 270
+      }
+    ],
+    "snowy=true": {
+      "model": "reimaginingpotatoes:block/peelgrass_block_snow"
+    }
+  }
+}

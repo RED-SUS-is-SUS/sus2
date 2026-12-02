@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/orientable",
+  "textures": {
+    "front": "reimaginingpotatoes:block/potato_refinery_front",
+    "side": "reimaginingpotatoes:block/potato_refinery_side",
+    "top": "reimaginingpotatoes:block/potato_refinery_top"
+  }
+}

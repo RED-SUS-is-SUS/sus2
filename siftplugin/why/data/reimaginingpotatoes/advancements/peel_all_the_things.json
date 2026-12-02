@@ -1,0 +1,46 @@
+{
+  "parent": "reimaginingpotatoes:potato_peeler",
+  "criteria": {
+    "peel_armor": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:peel_potato_armor"
+    },
+    "peel_block": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:peel_block"
+    },
+    "peel_sheep": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:peel_potato_sheep"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.peel_all_the_things.description"
+    },
+    "frame": "challenge",
+    "hidden": true,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_peeler",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.peel_all_the_things.title"
+    }
+  },
+  "requirements": [
+    [
+      "peel_block"
+    ],
+    [
+      "peel_sheep"
+    ],
+    [
+      "peel_armor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

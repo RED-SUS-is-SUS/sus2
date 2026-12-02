@@ -1,0 +1,20 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "reimaginingpotatoes:block/potone"
+      },
+      {
+        "model": "reimaginingpotatoes:block/potone_mirrored"
+      },
+      {
+        "model": "reimaginingpotatoes:block/potone",
+        "y": 180
+      },
+      {
+        "model": "reimaginingpotatoes:block/potone_mirrored",
+        "y": 180
+      }
+    ]
+  }
+}

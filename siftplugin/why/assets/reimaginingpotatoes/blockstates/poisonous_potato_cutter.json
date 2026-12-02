@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=east": {
+      "model": "reimaginingpotatoes:block/poisonous_potato_cutter",
+      "y": 90
+    },
+    "facing=north": {
+      "model": "reimaginingpotatoes:block/poisonous_potato_cutter"
+    },
+    "facing=south": {
+      "model": "reimaginingpotatoes:block/poisonous_potato_cutter",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "reimaginingpotatoes:block/poisonous_potato_cutter",
+      "y": 270
+    }
+  }
+}

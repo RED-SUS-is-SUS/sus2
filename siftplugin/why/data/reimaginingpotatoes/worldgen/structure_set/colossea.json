@@ -1,0 +1,14 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "salt": 423446769,
+    "separation": 18,
+    "spacing": 60
+  },
+  "structures": [
+    {
+      "structure": "reimaginingpotatoes:colosseum",
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "reimaginingpotatoes:lashing_potato"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    },
+    "has_toxic_beam": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:toxic_beam"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "requirements": [
+    [
+      "has_toxic_beam",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "reimaginingpotatoes:lashing_potato"
+    ]
+  },
+  "sends_telemetry_event": false
+}

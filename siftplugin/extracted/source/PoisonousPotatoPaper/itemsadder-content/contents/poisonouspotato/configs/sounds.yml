@@ -1,0 +1,28 @@
+info:
+  namespace: poisonouspotato
+
+sounds:
+  rift:
+    path: rift
+    settings:
+      subtitle: "music.poisonouspotato.rift"
+      volume: 0.8
+      pitch: 1.0
+      stream: true
+      attenuation_distance: 48
+    jukebox:
+      enabled: true
+      description: "Rift"
+      comparator_output: 15
+  wellspring:
+    path: wellspring
+    settings:
+      subtitle: "music.poisonouspotato.wellspring"
+      volume: 0.75
+      pitch: 1.0
+      stream: true
+      attenuation_distance: 48
+    jukebox:
+      enabled: true
+      description: "Wellspring"
+      comparator_output: 15

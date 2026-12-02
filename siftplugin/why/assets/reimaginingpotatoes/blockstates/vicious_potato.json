@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "enabled=false": {
+      "model": "reimaginingpotatoes:block/vicious_potato"
+    },
+    "enabled=true": {
+      "model": "reimaginingpotatoes:block/vicious_potato_enabled"
+    }
+  }
+}

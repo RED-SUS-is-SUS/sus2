@@ -1,0 +1,79 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/town_centers/plains_fountain_01",
+        "processors": "reimaginingpotatoes:spoil_20_percent",
+        "projection": "rigid"
+      },
+      "weight": 50
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/town_centers/plains_meeting_point_1",
+        "processors": "reimaginingpotatoes:spoil_20_percent",
+        "projection": "rigid"
+      },
+      "weight": 50
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/town_centers/plains_meeting_point_2",
+        "processors": {
+          "processors": []
+        },
+        "projection": "rigid"
+      },
+      "weight": 50
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/town_centers/plains_meeting_point_3",
+        "processors": "reimaginingpotatoes:spoil_70_percent",
+        "projection": "rigid"
+      },
+      "weight": 50
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/zombie/town_centers/plains_fountain_01",
+        "processors": "reimaginingpotatoes:zombie_potato",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/zombie/town_centers/plains_meeting_point_1",
+        "processors": "reimaginingpotatoes:zombie_potato",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/zombie/town_centers/plains_meeting_point_2",
+        "processors": "reimaginingpotatoes:zombie_potato",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:legacy_single_pool_element",
+        "location": "reimaginingpotatoes:village/potato/zombie/town_centers/plains_meeting_point_3",
+        "processors": "reimaginingpotatoes:zombie_potato",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

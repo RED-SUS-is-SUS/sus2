@@ -1,0 +1,32 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/corners/edges/bottom",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/corners/edges/middle",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/corners/edges/top",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

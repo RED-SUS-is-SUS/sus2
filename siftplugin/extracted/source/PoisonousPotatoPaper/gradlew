@@ -1,0 +1,5 @@
+#!/bin/sh
+# Gradle start-up script for POSIX systems
+set -e
+DIRNAME=$(dirname "$0")
+exec "$DIRNAME/gradle/wrapper/gradle-wrapper.jar" "$@"

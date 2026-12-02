@@ -1,0 +1,31 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "get_peeled": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:get_peeled"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.get_peeled.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_peels"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.get_peeled.title"
+    }
+  },
+  "requirements": [
+    [
+      "get_peeled"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

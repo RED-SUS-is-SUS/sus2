@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "poisonouspotato:block/sift_plant_siftslate_stalks",
+    "particle": "poisonouspotato:block/sift_plant_siftslate_stalks"
+  }
+}

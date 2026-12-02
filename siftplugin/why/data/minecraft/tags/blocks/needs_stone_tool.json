@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:potone_iron_ore",
+    "reimaginingpotatoes:potone_lapis_ore",
+    "reimaginingpotatoes:potone_copper_ore",
+    "#reimaginingpotatoes:poisonous_potato_ores"
+  ]
+}

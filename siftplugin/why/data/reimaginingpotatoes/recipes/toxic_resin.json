@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "cookingtime": 300,
+  "experience": 0.1,
+  "ingredient": {
+    "item": "reimaginingpotatoes:poisonous_potato_oil"
+  },
+  "result": "reimaginingpotatoes:toxic_resin"
+}

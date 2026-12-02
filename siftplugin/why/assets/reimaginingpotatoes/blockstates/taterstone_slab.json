@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "reimaginingpotatoes:block/taterstone_slab"
+    },
+    "type=double": {
+      "model": "reimaginingpotatoes:block/taterstone"
+    },
+    "type=top": {
+      "model": "reimaginingpotatoes:block/taterstone_slab_top"
+    }
+  }
+}

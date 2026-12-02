@@ -1,0 +1,1959 @@
+{
+  "scaling": 1.0,
+  "textures": {
+    "elytra": {
+      "anim": []
+    },
+    "skin": {
+      "anim": []
+    }
+  },
+  "version": 1,
+  "scalingEx": {
+    "mining_speed": 1.0,
+    "eye_height": 1.0,
+    "hitbox_width": 2.0,
+    "third_person": 1.0,
+    "motion": 1.0,
+    "flight_speed": 1.0,
+    "mob_visibility": 1.0,
+    "reach": 1.0,
+    "health": 1.0,
+    "attack_speed": 1.0,
+    "view_bobbing": 1.0,
+    "render_rotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "step_height": 1.0,
+    "attack_knockback": 1.0,
+    "defense": 1.0,
+    "hitbox_height": 1.0,
+    "fall_damage": 1.0,
+    "attack_dmg": 1.0,
+    "render_scale": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    },
+    "render_position": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0
+    }
+  },
+  "elytraSize": {
+    "x": 64,
+    "y": 32
+  },
+  "skinType": "default",
+  "armor1Tex": true,
+  "hideHeadIfSkull": true,
+  "armor2Tex": true,
+  "elements": [
+    {
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": -4.0,
+            "y": -8.0,
+            "z": -4.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 7286090261675386880,
+          "faceUV": {
+            "east": {
+              "ex": 24,
+              "ey": 16,
+              "sx": 16,
+              "sy": 8,
+              "rot": "0",
+              "autoUV": false
+            },
+            "south": {
+              "ex": 32,
+              "ey": 16,
+              "sx": 24,
+              "sy": 8,
+              "rot": "0",
+              "autoUV": false
+            },
+            "north": {
+              "ex": 16,
+              "ey": 16,
+              "sx": 8,
+              "sy": 8,
+              "rot": "0",
+              "autoUV": false
+            },
+            "west": {
+              "ex": 8,
+              "ey": 16,
+              "sx": 0,
+              "sy": 8,
+              "rot": "0",
+              "autoUV": false
+            },
+            "up": {
+              "ex": 8,
+              "ey": 0,
+              "sx": 16,
+              "sy": 8,
+              "rot": "180",
+              "autoUV": false
+            },
+            "down": {
+              "ex": 16,
+              "ey": 8,
+              "sx": 24,
+              "sy": 0,
+              "rot": "180",
+              "autoUV": false
+            }
+          },
+          "textureSize": 1,
+          "size": {
+            "x": 8.0,
+            "y": 8.0,
+            "z": 8.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": -1.0,
+            "z": 0.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 5894797971202835456,
+              "faceUV": {
+                "east": {
+                  "ex": 24,
+                  "ey": 26,
+                  "sx": 17,
+                  "sy": 23,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "south": {
+                  "ex": 34,
+                  "ey": 26,
+                  "sx": 24,
+                  "sy": 23,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "north": {
+                  "ex": 17,
+                  "ey": 26,
+                  "sx": 7,
+                  "sy": 23,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "west": {
+                  "ex": 7,
+                  "ey": 26,
+                  "sx": 0,
+                  "sy": 23,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "up": {
+                  "ex": 7,
+                  "ey": 16,
+                  "sx": 17,
+                  "sy": 23,
+                  "rot": "180",
+                  "autoUV": false
+                },
+                "down": {
+                  "ex": 17,
+                  "ey": 23,
+                  "sx": 27,
+                  "sy": 16,
+                  "rot": "180",
+                  "autoUV": false
+                }
+              },
+              "textureSize": 1,
+              "size": {
+                "x": 10.0,
+                "y": 3.0,
+                "z": 7.0
+              },
+              "pos": {
+                "x": -5.0,
+                "y": -3.0,
+                "z": -5.0
+              },
+              "u": 0,
+              "singleTex": false,
+              "children": [
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 7886501972142960640,
+                  "textureSize": 1,
+                  "size": {
+                    "x": 8.0,
+                    "y": 1.0,
+                    "z": 4.0
+                  },
+                  "pos": {
+                    "x": 1.0,
+                    "y": 3.0,
+                    "z": 0.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 26,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Second Chin",
+                  "glow": false
+                },
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 4441546061366656512,
+                  "faceUV": {
+                    "north": {
+                      "ex": 16,
+                      "ey": 16,
+                      "sx": 8,
+                      "sy": 13,
+                      "rot": "0",
+                      "autoUV": true
+                    }
+                  },
+                  "textureSize": 1,
+                  "size": {
+                    "x": 8.0,
+                    "y": 3.0,
+                    "z": 1.0
+                  },
+                  "pos": {
+                    "x": 1.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "u": 8,
+                  "singleTex": false,
+                  "v": 13,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Mouth",
+                  "glow": false
+                }
+              ],
+              "v": 0,
+              "extrude": false,
+              "recolor": false,
+              "name": "Chubby Cheeks",
+              "glow": false
+            },
+            {
+              "mirror": false,
+              "mcScale": 0.5,
+              "offset": {
+                "x": -4.0,
+                "y": -7.0,
+                "z": -4.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 7129254101390475264,
+              "textureSize": 1,
+              "size": {
+                "x": 8.0,
+                "y": 8.0,
+                "z": 8.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": -1.0,
+                "z": 0.0
+              },
+              "u": 32,
+              "singleTex": false,
+              "v": 0,
+              "extrude": false,
+              "recolor": false,
+              "name": "Head Layer",
+              "glow": false
+            },
+            {
+              "itemRenderer": "head",
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 4016204372184231424,
+              "faceUV": {},
+              "textureSize": 1,
+              "size": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "u": 0,
+              "singleTex": false,
+              "v": 0,
+              "extrude": false,
+              "recolor": false,
+              "name": "Head Item",
+              "glow": false
+            }
+          ],
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "Real Head",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 1.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "head",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": -7.0,
+            "y": -5.0,
+            "z": -6.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 6428970825760388096,
+          "faceUV": {},
+          "textureSize": 1,
+          "size": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 4.0,
+            "z": -2.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -7.0,
+                "y": -5.0,
+                "z": -6.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 135357047419775200,
+              "textureSize": 1,
+              "size": {
+                "x": 14.0,
+                "y": 5.0,
+                "z": 12.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 2.0
+              },
+              "u": 0,
+              "singleTex": false,
+              "children": [
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -7.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 300.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 4190620294189786112,
+                  "textureSize": 1,
+                  "size": {
+                    "x": 13.72,
+                    "y": 5.0,
+                    "z": 12.0
+                  },
+                  "pos": {
+                    "x": 0.1,
+                    "y": -5.0,
+                    "z": -6.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 33,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Breasts",
+                  "glow": false
+                },
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -2.0,
+                    "y": 0.0,
+                    "z": -6.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 7.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 1056056329906206592,
+                  "textureSize": 1,
+                  "size": {
+                    "x": 6.0,
+                    "y": 0.0,
+                    "z": 9.0
+                  },
+                  "pos": {
+                    "x": -4.09,
+                    "y": -5.8,
+                    "z": 1.5
+                  },
+                  "u": 31,
+                  "singleTex": false,
+                  "v": 22,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Hair Strand",
+                  "glow": false
+                }
+              ],
+              "v": 33,
+              "extrude": false,
+              "recolor": false,
+              "name": "Busom",
+              "glow": false
+            },
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -9.0,
+                "y": -6.0,
+                "z": -11.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 6.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 1970539351019152384,
+              "faceUV": {
+                "east": {
+                  "ex": 0,
+                  "ey": 79,
+                  "sx": 18,
+                  "sy": 69,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "south": {
+                  "ex": 54,
+                  "ey": 79,
+                  "sx": 72,
+                  "sy": 69,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "north": {
+                  "ex": 18,
+                  "ey": 79,
+                  "sx": 36,
+                  "sy": 69,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "west": {
+                  "ex": 36,
+                  "ey": 79,
+                  "sx": 54,
+                  "sy": 69,
+                  "rot": "0",
+                  "autoUV": false
+                },
+                "up": {
+                  "ex": 36,
+                  "ey": 51,
+                  "sx": 18,
+                  "sy": 69,
+                  "rot": "180",
+                  "autoUV": false
+                },
+                "down": {
+                  "ex": 54,
+                  "ey": 69,
+                  "sx": 36,
+                  "sy": 51,
+                  "rot": "180",
+                  "autoUV": false
+                }
+              },
+              "textureSize": 1,
+              "size": {
+                "x": 20.0,
+                "y": 10.0,
+                "z": 18.0
+              },
+              "pos": {
+                "x": -1.0,
+                "y": 5.0,
+                "z": 2.5
+              },
+              "u": 0,
+              "singleTex": false,
+              "children": [
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -10.0,
+                    "y": -4.0,
+                    "z": -9.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 25.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 82424150010033568,
+                  "faceUV": {
+                    "east": {
+                      "ex": 69,
+                      "ey": 88,
+                      "sx": 81,
+                      "sy": 80,
+                      "rot": "0",
+                      "autoUV": false
+                    },
+                    "south": {
+                      "ex": 113,
+                      "ey": 88,
+                      "sx": 133,
+                      "sy": 80,
+                      "rot": "0",
+                      "autoUV": false
+                    },
+                    "north": {
+                      "ex": 81,
+                      "ey": 88,
+                      "sx": 101,
+                      "sy": 80,
+                      "rot": "0",
+                      "autoUV": false
+                    },
+                    "west": {
+                      "ex": 101,
+                      "ey": 88,
+                      "sx": 113,
+                      "sy": 80,
+                      "rot": "0",
+                      "autoUV": false
+                    },
+                    "up": {
+                      "ex": 101,
+                      "ey": 68,
+                      "sx": 81,
+                      "sy": 80,
+                      "rot": "180",
+                      "autoUV": false
+                    },
+                    "down": {
+                      "ex": 121,
+                      "ey": 80,
+                      "sx": 101,
+                      "sy": 68,
+                      "rot": "180",
+                      "autoUV": false
+                    }
+                  },
+                  "textureSize": 1,
+                  "size": {
+                    "x": 22.0,
+                    "y": 8.0,
+                    "z": 12.0
+                  },
+                  "pos": {
+                    "x": 0.0,
+                    "y": 1.0,
+                    "z": -3.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 0,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Lower Belly",
+                  "glow": false
+                }
+              ],
+              "v": 0,
+              "extrude": false,
+              "recolor": false,
+              "name": "Upper Belly",
+              "glow": false
+            }
+          ],
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "Upper Body",
+          "glow": false
+        },
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 1359677307814618880,
+          "faceUV": {},
+          "textureSize": 1,
+          "size": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 1.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 12.0,
+            "z": -1.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -12.0,
+                "y": -6.0,
+                "z": -8.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 355.0,
+                "y": 360.0,
+                "z": 360.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 396315302422420224,
+              "textureSize": 1,
+              "size": {
+                "x": 24.0,
+                "y": 12.0,
+                "z": 16.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 3.0
+              },
+              "u": 0,
+              "singleTex": false,
+              "v": 80,
+              "extrude": false,
+              "recolor": false,
+              "name": "Butt \u0026 Hips",
+              "glow": false
+            }
+          ],
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "Lower Body",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": -360.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "body",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 4967407613518853120,
+          "faceUV": {},
+          "textureSize": 1,
+          "size": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": true,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -3.0,
+                "y": 0.0,
+                "z": -3.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 5828912434978580480,
+              "textureSize": 1,
+              "size": {
+                "x": 6.0,
+                "y": 7.0,
+                "z": 6.0
+              },
+              "pos": {
+                "x": 1.0,
+                "y": -2.0,
+                "z": 0.0
+              },
+              "u": 59,
+              "singleTex": false,
+              "v": 43,
+              "extrude": false,
+              "recolor": false,
+              "name": "Left Bingowing",
+              "glow": false
+            },
+            {
+              "mirror": true,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -2.0,
+                "y": 0.0,
+                "z": -2.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 8105821721274082304,
+              "textureSize": 1,
+              "size": {
+                "x": 4.0,
+                "y": 6.0,
+                "z": 4.0
+              },
+              "pos": {
+                "x": 1.0,
+                "y": 4.0,
+                "z": 0.0
+              },
+              "u": 59,
+              "singleTex": false,
+              "children": [
+                {
+                  "itemRenderer": "left_hand",
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -1.0,
+                    "y": -9.0,
+                    "z": 0.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 1365146345389390592,
+                  "faceUV": {},
+                  "textureSize": 1,
+                  "size": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "pos": {
+                    "x": 0.0,
+                    "y": 5.0,
+                    "z": 0.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 0,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Left Hand Item",
+                  "glow": false
+                }
+              ],
+              "v": 57,
+              "extrude": false,
+              "recolor": false,
+              "name": "Left Forearm",
+              "glow": false
+            }
+          ],
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "Real Left Arm",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 2.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 310.0
+      },
+      "show": false,
+      "id": "left_arm",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 9080479249423476736,
+          "faceUV": {},
+          "textureSize": 1,
+          "size": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -3.0,
+                "y": 0.0,
+                "z": -3.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 1206611180692534272,
+              "textureSize": 1,
+              "size": {
+                "x": 6.0,
+                "y": 7.0,
+                "z": 6.0
+              },
+              "pos": {
+                "x": -1.0,
+                "y": -1.99,
+                "z": 0.0
+              },
+              "u": 84,
+              "singleTex": false,
+              "v": 43,
+              "extrude": false,
+              "recolor": false,
+              "name": "Right Bingowing",
+              "glow": false
+            },
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -2.0,
+                "y": 0.0,
+                "z": -2.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 360.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 6145664185782443008,
+              "textureSize": 1,
+              "size": {
+                "x": 4.0,
+                "y": 6.0,
+                "z": 4.0
+              },
+              "pos": {
+                "x": -1.0,
+                "y": 4.0,
+                "z": 0.0
+              },
+              "u": 84,
+              "singleTex": false,
+              "children": [
+                {
+                  "itemRenderer": "right_hand",
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": 1.0,
+                    "y": -9.0,
+                    "z": 0.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 341978218814199040,
+                  "faceUV": {},
+                  "textureSize": 1,
+                  "size": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "pos": {
+                    "x": 0.0,
+                    "y": 5.0,
+                    "z": 0.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 0,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Right Hand Item",
+                  "glow": false
+                }
+              ],
+              "v": 57,
+              "extrude": false,
+              "recolor": false,
+              "name": "Right Forearm",
+              "glow": false
+            }
+          ],
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "Real Right Arm",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": -2.0,
+        "y": 1.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 50.0
+      },
+      "show": false,
+      "id": "right_arm",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "children": [
+        {
+          "mirror": true,
+          "mcScale": 0.0,
+          "offset": {
+            "x": -7.0,
+            "y": -4.0,
+            "z": -6.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 1860866646964748544,
+          "textureSize": 1,
+          "size": {
+            "x": 14.0,
+            "y": 9.0,
+            "z": 12.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 3.0,
+            "z": 0.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": true,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -3.0,
+                "y": 0.0,
+                "z": -4.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 5713600990091867136,
+              "textureSize": 1,
+              "size": {
+                "x": 8.0,
+                "y": 6.0,
+                "z": 8.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0
+              },
+              "u": 0,
+              "singleTex": false,
+              "children": [
+                {
+                  "mirror": true,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -2.0,
+                    "y": 0.0,
+                    "z": -2.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 0.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 4582165571976275456,
+                  "textureSize": 1,
+                  "size": {
+                    "x": 4.0,
+                    "y": 4.0,
+                    "z": 4.0
+                  },
+                  "pos": {
+                    "x": 0.0,
+                    "y": 4.0,
+                    "z": 0.0
+                  },
+                  "u": 0,
+                  "singleTex": false,
+                  "v": 145,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Right Foot",
+                  "glow": false
+                }
+              ],
+              "v": 131,
+              "extrude": false,
+              "recolor": false,
+              "name": "Left Cankle",
+              "glow": false
+            }
+          ],
+          "v": 110,
+          "extrude": false,
+          "recolor": false,
+          "name": "Left Thunder Thigh",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 2.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "left_leg",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": -7.0,
+            "y": -4.0,
+            "z": -6.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 360.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 5236445725895155712,
+          "textureSize": 1,
+          "size": {
+            "x": 14.0,
+            "y": 9.0,
+            "z": 12.0
+          },
+          "pos": {
+            "x": 0.0,
+            "y": 3.0,
+            "z": 0.0
+          },
+          "u": 53,
+          "singleTex": false,
+          "children": [
+            {
+              "mirror": false,
+              "mcScale": 0.0,
+              "offset": {
+                "x": -5.0,
+                "y": 0.0,
+                "z": -4.0
+              },
+              "color": "0",
+              "hidden": false,
+              "texture": true,
+              "rotation": {
+                "x": 0.0,
+                "y": 0.0,
+                "z": 0.0
+              },
+              "show": true,
+              "scale": {
+                "x": 1.0,
+                "y": 1.0,
+                "z": 1.0
+              },
+              "storeID": 8409381504510938112,
+              "textureSize": 1,
+              "size": {
+                "x": 8.0,
+                "y": 6.0,
+                "z": 8.0
+              },
+              "pos": {
+                "x": 0.0,
+                "y": 1.0,
+                "z": 0.0
+              },
+              "u": 53,
+              "singleTex": false,
+              "children": [
+                {
+                  "mirror": false,
+                  "mcScale": 0.0,
+                  "offset": {
+                    "x": -2.0,
+                    "y": 0.0,
+                    "z": -2.0
+                  },
+                  "color": "0",
+                  "hidden": false,
+                  "texture": true,
+                  "rotation": {
+                    "x": 0.0,
+                    "y": 360.0,
+                    "z": 0.0
+                  },
+                  "show": true,
+                  "scale": {
+                    "x": 1.0,
+                    "y": 1.0,
+                    "z": 1.0
+                  },
+                  "storeID": 1381533936025422592,
+                  "textureSize": 1,
+                  "size": {
+                    "x": 4.0,
+                    "y": 4.0,
+                    "z": 4.0
+                  },
+                  "pos": {
+                    "x": 0.0,
+                    "y": 4.0,
+                    "z": 0.0
+                  },
+                  "u": 53,
+                  "singleTex": false,
+                  "v": 145,
+                  "extrude": false,
+                  "recolor": false,
+                  "name": "Left Foot",
+                  "glow": false
+                }
+              ],
+              "v": 131,
+              "extrude": false,
+              "recolor": false,
+              "name": "Right Cankle",
+              "glow": false
+            }
+          ],
+          "v": 110,
+          "extrude": false,
+          "recolor": false,
+          "name": "Right Thunder Thigh",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": -2.0,
+        "y": 0.0,
+        "z": 0.02
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "right_leg",
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 1.4901161E-8,
+            "y": 0.0,
+            "z": 360.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.2,
+            "y": 1.0,
+            "z": 1.2
+          },
+          "storeID": 5694311125956887552,
+          "textureSize": 1,
+          "size": {
+            "x": 8.0,
+            "y": 8.0,
+            "z": 8.0
+          },
+          "pos": {
+            "x": -4.78,
+            "y": -8.5,
+            "z": -5.0
+          },
+          "u": 0,
+          "singleTex": false,
+          "v": 0,
+          "extrude": false,
+          "recolor": false,
+          "name": "New Cube",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 0.0,
+        "y": -1.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_helmet",
+      "storeID": 5534463564329305088,
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "children": [
+        {
+          "mirror": true,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 2.0,
+            "y": 1.0,
+            "z": 2.0
+          },
+          "storeID": 2663613366245842432,
+          "textureSize": 1,
+          "size": {
+            "x": 4.0,
+            "y": 5.0,
+            "z": 4.0
+          },
+          "pos": {
+            "x": -3.0,
+            "y": -3.0,
+            "z": -4.0
+          },
+          "u": 40,
+          "singleTex": false,
+          "v": 16,
+          "extrude": false,
+          "recolor": false,
+          "name": "New Cube (2)",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_left_arm",
+      "storeID": 4780072503801535488,
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "children": [
+        {
+          "mirror": false,
+          "mcScale": 0.0,
+          "offset": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "color": "0",
+          "hidden": false,
+          "texture": true,
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 2.0,
+            "y": 1.0,
+            "z": 2.0
+          },
+          "storeID": 8651425672162947072,
+          "textureSize": 1,
+          "size": {
+            "x": 4.0,
+            "y": 5.0,
+            "z": 4.0
+          },
+          "pos": {
+            "x": -5.0,
+            "y": -3.0,
+            "z": -4.0
+          },
+          "u": 40,
+          "singleTex": false,
+          "v": 16,
+          "extrude": false,
+          "recolor": false,
+          "name": "New Cube",
+          "glow": false
+        }
+      ],
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_right_arm",
+      "storeID": 6869607087411900416,
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_leggings_body",
+      "storeID": 981119308002439296,
+      "showInEditor": false,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_left_leg",
+      "storeID": 2179625118024162560,
+      "showInEditor": false,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_right_leg",
+      "storeID": 6515759302867112960,
+      "showInEditor": false,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_left_foot",
+      "storeID": 469028912131315264,
+      "showInEditor": false,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_right_foot",
+      "storeID": 7549588991345257472,
+      "showInEditor": false,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 2.0,
+        "y": 0.0,
+        "z": 3.0
+      },
+      "rotation": {
+        "x": 20.0,
+        "y": 10.0,
+        "z": 0.0
+      },
+      "show": true,
+      "id": "elytra_left",
+      "storeID": 7298102330137563136,
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": -2.0,
+        "y": 0.0,
+        "z": 3.0
+      },
+      "rotation": {
+        "x": 20.0,
+        "y": 350.0,
+        "z": 0.0
+      },
+      "show": true,
+      "id": "elytra_right",
+      "storeID": 6310319605314747392,
+      "showInEditor": true,
+      "dup": false
+    },
+    {
+      "customPart": true,
+      "pos": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "show": false,
+      "id": "armor_body",
+      "storeID": 0,
+      "showInEditor": false,
+      "dup": false
+    }
+  ],
+  "skinSize": {
+    "x": 256,
+    "y": 256
+  },
+  "removeArmorOffset": true,
+  "firstPersonHand": {
+    "left": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    },
+    "right": {
+      "rotation": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "scale": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      },
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "z": 0.0
+      }
+    }
+  }
+}

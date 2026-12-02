@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 1,
+  "ingredient": {
+    "item": "reimaginingpotatoes:baked_potato_bricks"
+  },
+  "result": "reimaginingpotatoes:baked_potato_brick_wall"
+}

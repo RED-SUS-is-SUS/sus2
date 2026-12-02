@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "food",
+  "cookingtime": 200,
+  "experience": 0.35,
+  "ingredient": {
+    "item": "reimaginingpotatoes:poisonous_potato_slices"
+  },
+  "result": "reimaginingpotatoes:poisonous_potato_chips"
+}

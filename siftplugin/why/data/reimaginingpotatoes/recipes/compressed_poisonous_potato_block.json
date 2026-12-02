@@ -1,0 +1,36 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    },
+    {
+      "item": "reimaginingpotatoes:poisonous_potato_block"
+    }
+  ],
+  "result": {
+    "item": "reimaginingpotatoes:compressed_poisonous_potato_block"
+  }
+}

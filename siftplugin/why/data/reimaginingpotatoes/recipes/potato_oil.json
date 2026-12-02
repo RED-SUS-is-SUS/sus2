@@ -1,0 +1,18 @@
+{
+  "type": "reimaginingpotatoes:potato_refinery",
+  "operation": "extraction",
+  "refinery_time": 100,
+  "input_1":{
+    "id": "minecraft:potato",
+    "count": 1
+  },
+  "input_2":{
+    "id": "minecraft:glass_bottle",
+    "count": 1
+  },
+  "output":{
+    "id": "reimaginingpotatoes:potato_oil",
+    "count": 1,
+    "potion": "reimaginingpotatoes:potato_oil"
+  }
+}

@@ -1,0 +1,29 @@
+name: PoisonousPotato
+version: '${version}'
+main: dev.potatodimensions.PoisonousPotatoPlugin
+api-version: '26.1.2'
+softdepend: [ItemsAdder]
+authors: [OpenAI]
+description: Floating-island Poisonous Potato Isles, Mielon's The Sift adaptation, Ancient City McDonald's structures, and Luke's Mom encounter.
+commands:
+  pp:
+    description: PoisonousPotato administration and site status.
+    usage: /pp <status|sites|scan|give|reload|itemsadder>
+  potato:
+    description: Enter or exit the Poisonous Potato world.
+    usage: /potato <enter|exit|status|locate|progress>
+    permission: poisonouspotato.potato.use
+  sift:
+    description: Enter or exit The Sift world.
+    usage: /sift <enter|exit|status|progress|map camp|map lair>
+    permission: poisonouspotato.sift.use
+permissions:
+  poisonouspotato.admin:
+    description: Administer PoisonousPotato.
+    default: op
+  poisonouspotato.potato.use:
+    description: Travel to and from Poisonous Potato Isles.
+    default: true
+  poisonouspotato.sift.use:
+    description: Travel to and from The Sift.
+    default: true

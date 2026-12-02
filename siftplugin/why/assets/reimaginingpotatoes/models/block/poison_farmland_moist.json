@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/template_farmland",
+  "textures": {
+    "dirt": "reimaginingpotatoes:block/terredepomme",
+    "top": "reimaginingpotatoes:block/poison_farmland_moist"
+  }
+}

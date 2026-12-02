@@ -1,0 +1,31 @@
+{
+  "parent": "reimaginingpotatoes:enter_the_potato",
+  "criteria": {
+    "bring_home_the_corruption": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:bring_home_corruption"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.bring_home_the_corruption.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "reimaginingpotatoes:corrupted_peelgrass_block"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.bring_home_the_corruption.title"
+    }
+  },
+  "requirements": [
+    [
+      "bring_home_the_corruption"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

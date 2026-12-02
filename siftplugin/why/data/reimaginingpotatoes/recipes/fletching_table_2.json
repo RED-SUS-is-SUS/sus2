@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "reimaginingpotatoes:fletching_table_new"
+    }
+  ],
+  "result": {
+    "item": "minecraft:fletching_table"
+  }
+}

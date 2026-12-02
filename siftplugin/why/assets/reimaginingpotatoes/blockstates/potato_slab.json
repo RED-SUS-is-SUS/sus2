@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "reimaginingpotatoes:block/potato_slab"
+    },
+    "type=double": {
+      "model": "reimaginingpotatoes:block/potato_planks"
+    },
+    "type=top": {
+      "model": "reimaginingpotatoes:block/potato_slab_top"
+    }
+  }
+}

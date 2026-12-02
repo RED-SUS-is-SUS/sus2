@@ -1,0 +1,39 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "poisonous_potato_fries": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:poisonous_potato_fries"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.craft_poisonous_potato_fries.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_potato_fries"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.craft_poisonous_potato_fries.title"
+    }
+  },
+  "requirements": [
+    [
+      "poisonous_potato_fries"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

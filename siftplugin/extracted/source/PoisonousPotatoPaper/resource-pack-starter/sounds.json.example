@@ -1,0 +1,18 @@
+{
+  "music_disc.rift": {
+    "sounds": [
+      {
+        "name": "poisonouspotato:music/rift",
+        "stream": true
+      }
+    ]
+  },
+  "music_disc.wellspring": {
+    "sounds": [
+      {
+        "name": "poisonouspotato:music/wellspring",
+        "stream": true
+      }
+    ]
+  }
+}

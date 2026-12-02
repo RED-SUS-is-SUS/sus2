@@ -1,0 +1,22 @@
+{
+  "parent": "poisonouspotato:the_sift/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:wither_rose"
+    },
+    "title": {
+      "text": "The Sculkflower"
+    },
+    "description": {
+      "text": "Recover the Sculkflower from the Sculkers’ Lair."
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

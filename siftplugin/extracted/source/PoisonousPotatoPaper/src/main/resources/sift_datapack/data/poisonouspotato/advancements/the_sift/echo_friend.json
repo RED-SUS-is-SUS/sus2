@@ -1,0 +1,22 @@
+{
+  "parent": "poisonouspotato:the_sift/root",
+  "display": {
+    "icon": {
+      "id": "minecraft:echo_shard"
+    },
+    "title": {
+      "text": "A Helpful Echo"
+    },
+    "description": {
+      "text": "Befriend an Echo Golem with an Echo Shard."
+    },
+    "show_toast": true,
+    "announce_to_chat": false,
+    "frame": "task"
+  },
+  "criteria": {
+    "earned": {
+      "trigger": "minecraft:impossible"
+    }
+  }
+}

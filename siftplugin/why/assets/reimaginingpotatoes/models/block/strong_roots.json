@@ -1,0 +1,6 @@
+{
+  "parent": "reimaginingpotatoes:block/template_roots",
+  "textures": {
+    "texture": "reimaginingpotatoes:block/strong_roots"
+  }
+}

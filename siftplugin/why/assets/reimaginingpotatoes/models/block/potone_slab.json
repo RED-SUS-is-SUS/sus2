@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/slab",
+  "textures": {
+    "bottom": "reimaginingpotatoes:block/potone",
+    "side": "reimaginingpotatoes:block/potone",
+    "top": "reimaginingpotatoes:block/potone"
+  }
+}

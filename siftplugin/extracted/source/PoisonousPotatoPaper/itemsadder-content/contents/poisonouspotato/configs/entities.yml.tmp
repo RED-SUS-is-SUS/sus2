@@ -1,0 +1,237 @@
+info:
+  namespace: poisonouspotato
+
+entities:
+  batato:
+    display_name: "Batato"
+    model: entity/batato
+    texture: entity_textures/batato.png
+    type: BAT
+    animations:
+      idle: idle
+      fly: fly
+      attack: attack
+      hurt: hurt
+      death: death
+
+  poisonous_potato_zombie:
+    display_name: "Poisonous Potato Zombie"
+    model: entity/poisonous_potato_zombie
+    texture: entity_textures/poisonous_potato_zombie.png
+    type: HUSK
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      hurt: hurt
+      death: death
+
+  toxifin_slab:
+    display_name: "Toxifin Slab"
+    model: entity/toxifin
+    texture: entity_textures/toxifin.png
+    type: GUARDIAN
+    animations:
+      idle: idle
+      swim: swim
+      attack: attack
+      hurt: hurt
+      death: death
+
+  plaguewhale_slab:
+    display_name: "Plaguewhale Slab"
+    model: entity/plaguewhale
+    texture: entity_textures/plaguewhale.png
+    type: ELDER_GUARDIAN
+    animations:
+      idle: idle
+      swim: swim
+      attack: attack
+      hurt: hurt
+      death: death
+
+  mega_spud:
+    display_name: "Mega Spud"
+    model: entity/mega_spud
+    texture: entity_textures/mega_spud.png
+    type: RAVAGER
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      roar: roar
+      hurt: hurt
+      death: death
+      phase_transition: phase_transition
+
+  monarch:
+    display_name: "The Monarch"
+    model: entity/monarch
+    texture: entity_textures/poisonous_polytra.png
+    type: PHANTOM
+    animations:
+      idle: idle
+      fly: fly
+      attack: attack
+      swoop: swoop
+      hurt: hurt
+      death: death
+      phase2: phase2
+      soul_pulse: soul_pulse
+
+  blub:
+    display_name: "Blub"
+    model: entity/blub
+    texture: entity_textures/sheep_potato.png
+    type: RABBIT
+    animations:
+      idle: idle
+      hop: hop
+      stack: stack
+      attack: attack
+      hurt: hurt
+      death: death
+
+  nuzzle:
+    display_name: "Nuzzle"
+    model: entity/nuzzle
+    texture: entity_textures/sheep_potato.png
+    type: SHEEP
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      hurt: hurt
+      death: death
+
+  slabber:
+    display_name: "Slabber"
+    model: entity/slabber
+    texture: entity_textures/sheep_potato.png
+    type: SLIME
+    animations:
+      idle: idle
+      bounce: bounce
+      split: split
+      attack: attack
+      hurt: hurt
+      death: death
+
+  singer:
+    display_name: "Singer"
+    model: entity/singer
+    texture: entity_textures/villager_potato.png
+    type: VILLAGER
+    animations:
+      idle: idle
+      walk: walk
+      sing: sing
+      attack: attack
+      hurt: hurt
+      death: death
+
+  echo_golem:
+    display_name: "Echo Golem"
+    model: entity/echo_golem
+    texture: entity_textures/husk_potato.png
+    type: IRON_GOLEM
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      bond: bond
+      hurt: hurt
+      death: death
+
+  sifter_seedling:
+    display_name: "Sifter Seedling"
+    model: entity/sifter_seedling
+    texture: entity_textures/husk_potato.png
+    type: HUSK
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      hurt: hurt
+      death: death
+
+  sifter_nester:
+    display_name: "Sifter Nester"
+    model: entity/sifter_nester
+    texture: entity_textures/spider_potato.png
+    type: CAVE_SPIDER
+    animations:
+      idle: idle
+      walk: walk
+      leap: leap
+      attack: attack
+      hurt: hurt
+      death: death
+
+  sifter_pollinator:
+    display_name: "Sifter Pollinator"
+    model: entity/sifter_pollinator
+    texture: entity_textures/bee_potato.png
+    type: BEE
+    animations:
+      idle: idle
+      fly: fly
+      shoot: shoot
+      attack: attack
+      hurt: hurt
+      death: death
+
+  stalker:
+    display_name: "Stalker"
+    model: entity/stalker
+    texture: entity_textures/husk_potato.png
+    type: HUSK
+    animations:
+      idle: idle
+      walk: walk
+      attack: attack
+      hurt: hurt
+      death: death
+
+  scavenger:
+    display_name: "Scavenger"
+    model: entity/scavenger
+    texture: entity_textures/spider_potato.png
+    type: CAVE_SPIDER
+    animations:
+      idle: idle
+      walk: walk
+      leap: leap
+      attack: attack
+      hurt: hurt
+      death: death
+
+  dark_sniffer:
+    display_name: "Dark Sniffer"
+    model: entity/dark_sniffer
+    texture: entity_textures/husk_potato.png
+    type: SNIFFER
+    animations:
+      idle: idle
+      walk: walk
+      sniff: sniff
+      pull: pull
+      attack: attack
+      hurt: hurt
+      death: death
+
+  lukes_mom:
+    display_name: "Lukes Mom"
+    model: entity/lukes_mom
+    texture: entity_textures/lukes_mom.png
+    type: RAVAGER
+    animations:
+      idle: idle
+      walk: walk
+      run: run
+      attack: attack
+      roar: roar
+      hurt: hurt
+      death: death
+      sneak: sneak
+      swim: swim

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "reimaginingpotatoes:block/yellow_potato_peels_block"
+  }
+}

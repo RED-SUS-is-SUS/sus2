@@ -1,0 +1,32 @@
+{
+  "parent": "reimaginingpotatoes:lubricate_item",
+  "criteria": {
+    "lubricate_boots": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:get_lubricated_boots"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.lubricate_boots.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_pota_toes",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.lubricate_boots.title"
+    }
+  },
+  "requirements": [
+    [
+      "lubricate_boots"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

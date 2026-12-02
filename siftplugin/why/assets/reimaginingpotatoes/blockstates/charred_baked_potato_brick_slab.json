@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "reimaginingpotatoes:block/charred_baked_potato_brick_slab"
+    },
+    "type=double": {
+      "model": "reimaginingpotatoes:block/charred_baked_potato_bricks"
+    },
+    "type=top": {
+      "model": "reimaginingpotatoes:block/charred_baked_potato_brick_slab_top"
+    }
+  }
+}

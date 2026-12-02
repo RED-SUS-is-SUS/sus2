@@ -1,0 +1,2672 @@
+﻿{
+    "meta":  {
+                 "format_version":  "4.5",
+                 "model_format":  "free",
+                 "box_uv":  true
+             },
+    "name":  "lukes_mom",
+    "geometry_name":  "",
+    "visible_box":  [
+                        1,
+                        1,
+                        0
+                    ],
+    "variable_placeholders":  "",
+    "variable_placeholder_buttons":  [
+
+                                     ],
+    "timeline_setups":  [
+
+                        ],
+    "unhandled_root_fields":  {
+
+                              },
+    "resolution":  {
+                       "width":  256,
+                       "height":  256
+                   },
+    "elements":  [
+                     {
+                         "name":  "head",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-8",
+                                      24,
+                                      "-8"
+                                  ],
+                         "to":  [
+                                    "-816",
+                                    40,
+                                    "-816"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-88",
+                                        24,
+                                        "-88"
+                                    ],
+                         "uv_offset":  [
+                                           0,
+                                           32
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "0a5b57d7-dc51-479a-9707-c47012c90ff2"
+                     },
+                     {
+                         "name":  "head_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-9",
+                                      23,
+                                      "-9"
+                                  ],
+                         "to":  [
+                                    "-918",
+                                    41,
+                                    "-918"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-99",
+                                        23,
+                                        "-99"
+                                    ],
+                         "uv_offset":  [
+                                           128,
+                                           32
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "4c9adca0-9470-4641-9d6f-5317c75768b7"
+                     },
+                     {
+                         "name":  "chubby_cheeks",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-10",
+                                      28,
+                                      "-10"
+                                  ],
+                         "to":  [
+                                    "-1020",
+                                    34,
+                                    "-1014"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-1010",
+                                        28,
+                                        "-107"
+                                    ],
+                         "uv_offset":  [
+                                           0,
+                                           0
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "425232d9-3cb1-4b89-a530-58b09a056f5b"
+                     },
+                     {
+                         "name":  "second_chin",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-6",
+                                      22,
+                                      "-6"
+                                  ],
+                         "to":  [
+                                    "-612",
+                                    24,
+                                    "-68"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-66",
+                                        22,
+                                        "-64"
+                                    ],
+                         "uv_offset":  [
+                                           64,
+                                           0
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "5c49eb8c-7031-4efd-a4fa-615e10646509"
+                     },
+                     {
+                         "name":  "mouth",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-6",
+                                      26,
+                                      "-9"
+                                  ],
+                         "to":  [
+                                    "-612",
+                                    28,
+                                    "-92"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-66",
+                                        26,
+                                        "-91"
+                                    ],
+                         "uv_offset":  [
+                                           96,
+                                           0
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "48711547-bb0f-403b-ac1b-6368c9ca8b4c"
+                     },
+                     {
+                         "name":  "hair_strand",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-8",
+                                      40,
+                                      "-4"
+                                  ],
+                         "to":  [
+                                    "-816",
+                                    44,
+                                    "-42"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-88",
+                                        40,
+                                        "-41"
+                                    ],
+                         "uv_offset":  [
+                                           192,
+                                           0
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "9fc86e54-0f2a-421f-b85a-38e8bc3ff5cb"
+                     },
+                     {
+                         "name":  "body",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-8",
+                                      0,
+                                      "-4"
+                                  ],
+                         "to":  [
+                                    "-816",
+                                    24,
+                                    "-48"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-88",
+                                        0,
+                                        "-44"
+                                    ],
+                         "uv_offset":  [
+                                           64,
+                                           80
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "208b207c-c890-40f6-bbc8-39c6a474617e"
+                     },
+                     {
+                         "name":  "body_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-9",
+                                      "-1",
+                                      "-5"
+                                  ],
+                         "to":  [
+                                    "-918",
+                                    "-126",
+                                    "-510"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-99",
+                                        "-1",
+                                        "-55"
+                                    ],
+                         "uv_offset":  [
+                                           64,
+                                           128
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "400f3bd6-9e09-4e62-b41c-9758b0be7182"
+                     },
+                     {
+                         "name":  "breasts",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-7",
+                                      8,
+                                      "-8"
+                                  ],
+                         "to":  [
+                                    "-714",
+                                    18,
+                                    "-84"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-77",
+                                        8,
+                                        "-82"
+                                    ],
+                         "uv_offset":  [
+                                           128,
+                                           80
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "9f86cd55-4d06-4989-9aa6-873d2d238eb8"
+                     },
+                     {
+                         "name":  "arm_r",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4",
+                                      0,
+                                      "-2"
+                                  ],
+                         "to":  [
+                                    "-46",
+                                    24,
+                                    "-24"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-43",
+                                        0,
+                                        "-22"
+                                    ],
+                         "uv_offset":  [
+                                           160,
+                                           64
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "ea267c73-419c-4acc-a81e-b8043d78112c"
+                     },
+                     {
+                         "name":  "arm_r_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4.5",
+                                      "-0.5",
+                                      "-2.5"
+                                  ],
+                         "to":  [
+                                    "-4.57",
+                                    "-0.525",
+                                    "-2.55"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-4.53.5",
+                                        "-0.5",
+                                        "-2.52.5"
+                                    ],
+                         "uv_offset":  [
+                                           192,
+                                           64
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "0a94fbca-3170-4602-a977-62d138133d06"
+                     },
+                     {
+                         "name":  "arm_l",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-2",
+                                      0,
+                                      "-2"
+                                  ],
+                         "to":  [
+                                    "-26",
+                                    24,
+                                    "-24"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-23",
+                                        0,
+                                        "-22"
+                                    ],
+                         "uv_offset":  [
+                                           128,
+                                           192
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "189434f6-1d39-4354-b4d1-bb955dc3acad"
+                     },
+                     {
+                         "name":  "arm_l_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-2.5",
+                                      "-0.5",
+                                      "-2.5"
+                                  ],
+                         "to":  [
+                                    "-2.57",
+                                    "-0.525",
+                                    "-2.55"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-2.53.5",
+                                        "-0.5",
+                                        "-2.52.5"
+                                    ],
+                         "uv_offset":  [
+                                           160,
+                                           192
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "93d0e0bb-23ab-4768-ba98-c7e8bfe5fb08"
+                     },
+                     {
+                         "name":  "leg_r",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4",
+                                      0,
+                                      "-2"
+                                  ],
+                         "to":  [
+                                    "-48",
+                                    24,
+                                    "-24"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-44",
+                                        0,
+                                        "-22"
+                                    ],
+                         "uv_offset":  [
+                                           0,
+                                           80
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "4d0940cb-9f04-4f12-9428-c3671f235870"
+                     },
+                     {
+                         "name":  "leg_r_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4.5",
+                                      "-0.5",
+                                      "-2.5"
+                                  ],
+                         "to":  [
+                                    "-4.59",
+                                    "-0.525",
+                                    "-2.55"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-4.54.5",
+                                        "-0.5",
+                                        "-2.52.5"
+                                    ],
+                         "uv_offset":  [
+                                           0,
+                                           128
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "7982f106-97ba-4e05-b1ab-4c8da2c4cebc"
+                     },
+                     {
+                         "name":  "leg_l",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4",
+                                      0,
+                                      "-2"
+                                  ],
+                         "to":  [
+                                    "-48",
+                                    24,
+                                    "-24"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0,
+                         "origin":  [
+                                        "-44",
+                                        0,
+                                        "-22"
+                                    ],
+                         "uv_offset":  [
+                                           64,
+                                           208
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "360b8240-12ad-4728-87e5-c80e62c0224c"
+                     },
+                     {
+                         "name":  "leg_l_layer",
+                         "box_uv":  true,
+                         "rescale":  false,
+                         "locked":  false,
+                         "render_order":  "default",
+                         "allow_mirror_modeling":  true,
+                         "from":  [
+                                      "-4.5",
+                                      "-0.5",
+                                      "-2.5"
+                                  ],
+                         "to":  [
+                                    "-4.59",
+                                    "-0.525",
+                                    "-2.55"
+                                ],
+                         "autouv":  0,
+                         "color":  0,
+                         "inflate":  0.5,
+                         "origin":  [
+                                        "-4.54.5",
+                                        "-0.5",
+                                        "-2.52.5"
+                                    ],
+                         "uv_offset":  [
+                                           96,
+                                           208
+                                       ],
+                         "visibility":  true,
+                         "uuid":  "50de1ca3-2e2d-47d1-aace-11c7821526dc"
+                     }
+                 ],
+    "outliner":  [
+                     {
+                         "name":  "head",
+                         "origin":  [
+                                        0,
+                                        48,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "80026995-3a34-4ad2-a810-4e6d12b44ce2",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "0a5b57d7-dc51-479a-9707-c47012c90ff2",
+                                          "4c9adca0-9470-4641-9d6f-5317c75768b7",
+                                          "425232d9-3cb1-4b89-a530-58b09a056f5b",
+                                          "5c49eb8c-7031-4efd-a4fa-615e10646509",
+                                          "48711547-bb0f-403b-ac1b-6368c9ca8b4c",
+                                          "9fc86e54-0f2a-421f-b85a-38e8bc3ff5cb"
+                                      ]
+                     },
+                     {
+                         "name":  "body",
+                         "origin":  [
+                                        0,
+                                        24,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "d80d9337-39aa-47a7-88df-0a3b3fa5c259",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "208b207c-c890-40f6-bbc8-39c6a474617e",
+                                          "400f3bd6-9e09-4e62-b41c-9758b0be7182",
+                                          {
+                                              "name":  "breasts_bone",
+                                              "origin":  [
+                                                             0,
+                                                             24,
+                                                             0
+                                                         ],
+                                              "rotation":  [
+                                                               -60,
+                                                               0,
+                                                               0
+                                                           ],
+                                              "bedrock_binding":  "",
+                                              "color":  0,
+                                              "uuid":  "a7b32098-75ee-4a48-b88b-96b6ad8aa072",
+                                              "export":  true,
+                                              "isOpen":  true,
+                                              "locked":  false,
+                                              "visibility":  true,
+                                              "autouv":  0,
+                                              "children":  [
+                                                               "9f86cd55-4d06-4989-9aa6-873d2d238eb8"
+                                                           ]
+                                          }
+                                      ]
+                     },
+                     {
+                         "name":  "arm_r",
+                         "origin":  [
+                                        -12,
+                                        48,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "aa32ed1a-b138-4d13-a693-3fc376eb5c56",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "ea267c73-419c-4acc-a81e-b8043d78112c",
+                                          "0a94fbca-3170-4602-a977-62d138133d06"
+                                      ]
+                     },
+                     {
+                         "name":  "arm_l",
+                         "origin":  [
+                                        12,
+                                        48,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "0f8002c9-3e51-4be7-9360-9bc6e1303447",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "189434f6-1d39-4354-b4d1-bb955dc3acad",
+                                          "93d0e0bb-23ab-4768-ba98-c7e8bfe5fb08"
+                                      ]
+                     },
+                     {
+                         "name":  "leg_r",
+                         "origin":  [
+                                        -4,
+                                        24,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "082df9e0-2d08-4330-b093-66f19f2761c6",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "4d0940cb-9f04-4f12-9428-c3671f235870",
+                                          "7982f106-97ba-4e05-b1ab-4c8da2c4cebc"
+                                      ]
+                     },
+                     {
+                         "name":  "leg_l",
+                         "origin":  [
+                                        4,
+                                        24,
+                                        0
+                                    ],
+                         "rotation":  [
+                                          0,
+                                          0,
+                                          0
+                                      ],
+                         "bedrock_binding":  "",
+                         "color":  0,
+                         "uuid":  "fb48f9ce-7df0-45c6-bd95-8adfda5307aa",
+                         "export":  true,
+                         "isOpen":  true,
+                         "locked":  false,
+                         "visibility":  true,
+                         "autouv":  0,
+                         "children":  [
+                                          "360b8240-12ad-4728-87e5-c80e62c0224c",
+                                          "50de1ca3-2e2d-47d1-aace-11c7821526dc"
+                                      ]
+                     }
+                 ],
+    "textures":  [
+                     {
+                         "path":  "lukes_mom.png",
+                         "name":  "lukes_mom.png",
+                         "folder":  "entity",
+                         "namespace":  "poisonouspotato",
+                         "id":  "0",
+                         "particle":  false,
+                         "render_mode":  "default",
+                         "render_sides":  "auto",
+                         "frame_time":  1,
+                         "frame_order_type":  "loop",
+                         "frame_order":  "",
+                         "frame_interpolate":  false,
+                         "visible":  true,
+                         "internal":  true,
+                         "saved":  false,
+                         "uuid":  "5a5810f5-2634-45e9-bc1b-a35820063c3c",
+                         "source":  "data:image/png;base64,"
+                     }
+                 ],
+    "animations":  [
+                       {
+                           "uuid":  "111b4aab-5d57-4c5a-bde6-9b3e3b5bbc59",
+                           "name":  "idle",
+                           "loop":  "loop",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  2,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               4
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "2":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               4
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              1.5,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "2":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              -0.5,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "2":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                1,
+                                                                                                1,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1.5":  {
+                                                                                   "post":  [
+                                                                                                -0.5,
+                                                                                                -1,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "2":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -4
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "2":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -4
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "47a016a6-2930-41f1-ab5c-eca4c5ade948",
+                           "name":  "walk",
+                           "loop":  "loop",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  1,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.25":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 4,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.75":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -4,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.25":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -1,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.75":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -1,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "leg_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -30,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -30,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "leg_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 30,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.25":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -4,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.75":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 4,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 30,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -30,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "ca507878-d70d-4b6b-be0c-b2ff8a481d67",
+                           "name":  "run",
+                           "loop":  "loop",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  0.6,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              -15,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.15":  {
+                                                                                    "post":  [
+                                                                                                 -15,
+                                                                                                 6,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                -15,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.45":  {
+                                                                                    "post":  [
+                                                                                                 -15,
+                                                                                                 -6,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.6":  {
+                                                                                   "post":  [
+                                                                                                -15,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.15":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -2,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.45":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -2,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.6":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "leg_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               60,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 -60,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.6":  {
+                                                                                    "post":  [
+                                                                                                 60,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               55,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 -55,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.6":  {
+                                                                                    "post":  [
+                                                                                                 55,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "leg_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -60,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 60,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.6":  {
+                                                                                    "post":  [
+                                                                                                 -60,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              }
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "15":  {
+                                                                                  "post":  [
+                                                                                               {
+
+                                                                                               },
+                                                                                               {
+
+                                                                                               },
+                                                                                               {
+
+                                                                                               }
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -55,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 55,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.6":  {
+                                                                                    "post":  [
+                                                                                                 -55,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "3d0c7b43-9e62-491c-898d-676c4a75fb04",
+                           "name":  "attack",
+                           "loop":  "once",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  0.5,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -90,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.1":  {
+                                                                                    "post":  [
+                                                                                                 -130,
+                                                                                                 0,
+                                                                                                 10
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 20,
+                                                                                                 0,
+                                                                                                 5
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 0,
+                                                                                                 5
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              -15,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.15":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 -20,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                5,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              15,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.15":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 20,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                -5,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  }
+                                     }
+                       },
+                       {
+                           "uuid":  "5b0b1bb9-e36a-4a7c-9b39-a0a2d5f0fa20",
+                           "name":  "roar",
+                           "loop":  "once",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  1,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.2":  {
+                                                                                    "post":  [
+                                                                                                 -130,
+                                                                                                 0,
+                                                                                                 -30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -140,
+                                                                                                 0,
+                                                                                                 -40
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.8":  {
+                                                                                    "post":  [
+                                                                                                 -130,
+                                                                                                 0,
+                                                                                                 -30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.2":  {
+                                                                                   "post":  [
+                                                                                                -10,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                -15,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.8":  {
+                                                                                   "post":  [
+                                                                                                -10,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                2,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.2":  {
+                                                                                   "post":  [
+                                                                                                -35,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                -40,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.8":  {
+                                                                                   "post":  [
+                                                                                                -30,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.2":  {
+                                                                                    "post":  [
+                                                                                                 -130,
+                                                                                                 0,
+                                                                                                 30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -140,
+                                                                                                 0,
+                                                                                                 40
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.8":  {
+                                                                                    "post":  [
+                                                                                                 -130,
+                                                                                                 0,
+                                                                                                 30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "8f91ab68-4875-4a35-81b2-a16ba613b3b2",
+                           "name":  "hurt",
+                           "loop":  "once",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  0.3,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.1":  {
+                                                                                    "post":  [
+                                                                                                 -30,
+                                                                                                 0,
+                                                                                                 -15
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.1":  {
+                                                                                   "post":  [
+                                                                                                -20,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.2":  {
+                                                                                   "post":  [
+                                                                                                10,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.1":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                3,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.1":  {
+                                                                                   "post":  [
+                                                                                                20,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.2":  {
+                                                                                   "post":  [
+                                                                                                -5,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "0.3":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.1":  {
+                                                                                    "post":  [
+                                                                                                 -30,
+                                                                                                 0,
+                                                                                                 15
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.3":  {
+                                                                                    "post":  [
+                                                                                                 0,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "3daa6606-90be-4fda-936f-3ae0bf482b8e",
+                           "name":  "death",
+                           "loop":  "once",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  1.5,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                -30,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              -75,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1.5":  {
+                                                                                   "post":  [
+                                                                                                -90,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                -4,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              -16,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                -24,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "leg_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 20,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1.5":  {
+                                                                                    "post":  [
+                                                                                                 10,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 80
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "leg_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 20,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1.5":  {
+                                                                                    "post":  [
+                                                                                                 10,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                20,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              30,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "1.5":  {
+                                                                                   "post":  [
+                                                                                                15,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               0,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 -30
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 -80
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "6379a34d-46d4-4b33-a7f7-7013377a8034",
+                           "name":  "sneak",
+                           "loop":  "loop",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  1,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              25,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                27,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              25,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              }
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "-6":  {
+                                                                                  "post":  [
+                                                                                               {
+
+                                                                                               },
+                                                                                               {
+
+                                                                                               },
+                                                                                               {
+
+                                                                                               }
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                       "2":  {
+                                                                                 "post":  [
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              }
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "leg_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 5
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "leg_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              }
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "-25":  {
+                                                                                   "post":  [
+                                                                                                {
+
+                                                                                                },
+                                                                                                {
+
+                                                                                                },
+                                                                                                {
+
+                                                                                                }
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 -5
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -15,
+                                                                                               0,
+                                                                                               -5
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   }
+                                     }
+                       },
+                       {
+                           "uuid":  "10275b87-b95f-4313-800c-529e2002109b",
+                           "name":  "swim",
+                           "loop":  "loop",
+                           "override":  false,
+                           "anim_time_update":  "",
+                           "blend_weight":  "",
+                           "length":  1,
+                           "snapping":  24,
+                           "selected":  false,
+                           "saved":  true,
+                           "path":  "",
+                           "bones":  {
+                                         "body":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              },
+                                                                                              {
+
+                                                                                              }
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "-90":  {
+                                                                                   "post":  [
+                                                                                                {
+
+                                                                                                },
+                                                                                                {
+
+                                                                                                },
+                                                                                                {
+
+                                                                                                }
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               }
+                                                                   },
+                                                      "position":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                0,
+                                                                                                -2,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              0,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "leg_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -5,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.25":  {
+                                                                                     "post":  [
+                                                                                                  -20,
+                                                                                                  0,
+                                                                                                  0
+                                                                                              ],
+                                                                                     "interpolation":  "catmullrom"
+                                                                                 },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -35,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.75":  {
+                                                                                     "post":  [
+                                                                                                  -20,
+                                                                                                  0,
+                                                                                                  0
+                                                                                              ],
+                                                                                     "interpolation":  "catmullrom"
+                                                                                 },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -5,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "arm_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -150,
+                                                                                               0,
+                                                                                               20
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -140,
+                                                                                                 0,
+                                                                                                 25
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -150,
+                                                                                               0,
+                                                                                               20
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "leg_r":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -20,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.25":  {
+                                                                                     "post":  [
+                                                                                                  -35,
+                                                                                                  0,
+                                                                                                  0
+                                                                                              ],
+                                                                                     "interpolation":  "catmullrom"
+                                                                                 },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -20,
+                                                                                                 0,
+                                                                                                 0
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "0.75":  {
+                                                                                     "post":  [
+                                                                                                  -5,
+                                                                                                  0,
+                                                                                                  0
+                                                                                              ],
+                                                                                     "interpolation":  "catmullrom"
+                                                                                 },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -20,
+                                                                                               0,
+                                                                                               0
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   },
+                                         "head":  {
+                                                      "rotation":  {
+                                                                       "0":  {
+                                                                                 "post":  [
+                                                                                              90,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             },
+                                                                       "0.5":  {
+                                                                                   "post":  [
+                                                                                                80,
+                                                                                                0,
+                                                                                                0
+                                                                                            ],
+                                                                                   "interpolation":  "catmullrom"
+                                                                               },
+                                                                       "1":  {
+                                                                                 "post":  [
+                                                                                              90,
+                                                                                              0,
+                                                                                              0
+                                                                                          ],
+                                                                                 "interpolation":  "catmullrom"
+                                                                             }
+                                                                   }
+                                                  },
+                                         "arm_l":  {
+                                                       "rotation":  {
+                                                                        "0":  {
+                                                                                  "post":  [
+                                                                                               -150,
+                                                                                               0,
+                                                                                               -20
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              },
+                                                                        "0.5":  {
+                                                                                    "post":  [
+                                                                                                 -140,
+                                                                                                 0,
+                                                                                                 -25
+                                                                                             ],
+                                                                                    "interpolation":  "catmullrom"
+                                                                                },
+                                                                        "1":  {
+                                                                                  "post":  [
+                                                                                               -150,
+                                                                                               0,
+                                                                                               -20
+                                                                                           ],
+                                                                                  "interpolation":  "catmullrom"
+                                                                              }
+                                                                    }
+                                                   }
+                                     }
+                       }
+                   ],
+    "animation_controllers":  [
+
+                              ],
+    "backgrounds":  {
+
+                    }
+}

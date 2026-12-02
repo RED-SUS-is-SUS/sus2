@@ -1,0 +1,54 @@
+{
+  "duration": 1000,
+  "frames": [
+    {
+      "components": [
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 310.0
+          },
+          "show": false,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 3
+        },
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 50.0
+          },
+          "show": false,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 2
+        }
+      ]
+    }
+  ],
+  "interpolator": "poly_loop",
+  "loop": false,
+  "name": "",
+  "priority": 0,
+  "additive": true
+}

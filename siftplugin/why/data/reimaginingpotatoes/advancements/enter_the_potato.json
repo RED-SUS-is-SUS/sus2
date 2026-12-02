@@ -1,0 +1,33 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "entered_potato": {
+      "conditions": {
+        "to": "reimaginingpotatoes:potato"
+      },
+      "trigger": "minecraft:changed_dimension"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.enter_the_potato.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_of_knowledge"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.enter_the_potato.title"
+    }
+  },
+  "requirements": [
+    [
+      "entered_potato"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

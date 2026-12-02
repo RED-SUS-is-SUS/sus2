@@ -1,0 +1,23 @@
+{
+  "elements": [
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/corners/middle/corner_0",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    },
+    {
+      "element": {
+        "element_type": "minecraft:single_pool_element",
+        "location": "reimaginingpotatoes:colosseum/treasure/corners/middle/corner_1",
+        "processors": "reimaginingpotatoes:colosseum_veins",
+        "projection": "rigid"
+      },
+      "weight": 1
+    }
+  ],
+  "fallback": "minecraft:empty"
+}

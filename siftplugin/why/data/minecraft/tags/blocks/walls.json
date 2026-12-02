@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:potone_wall",
+    "reimaginingpotatoes:taterstone_wall",
+    "reimaginingpotatoes:baked_potato_brick_wall",
+    "reimaginingpotatoes:charred_baked_potato_brick_wall",
+    "reimaginingpotatoes:expired_baked_potato_brick_wall"
+  ]
+}

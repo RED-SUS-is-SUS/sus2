@@ -1,0 +1,32 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:resin_ore",
+    "reimaginingpotatoes:potone_diamond_ore",
+    "reimaginingpotatoes:potone_redstone_ore",
+    "reimaginingpotatoes:potone_copper_ore",
+    "reimaginingpotatoes:potone_iron_ore",
+    "reimaginingpotatoes:potone_gold_ore",
+    "reimaginingpotatoes:potone_lapis_ore",
+    "reimaginingpotatoes:potone",
+    "reimaginingpotatoes:potone_slab",
+    "reimaginingpotatoes:potone_stairs",
+    "reimaginingpotatoes:potone_wall",
+    "reimaginingpotatoes:taterstone",
+    "reimaginingpotatoes:taterstone_slab",
+    "reimaginingpotatoes:taterstone_stairs",
+    "reimaginingpotatoes:taterstone_wall",
+    "reimaginingpotatoes:expired_baked_potato_bricks",
+    "reimaginingpotatoes:expired_baked_potato_brick_slab",
+    "reimaginingpotatoes:expired_baked_potato_brick_stairs",
+    "reimaginingpotatoes:expired_baked_potato_brick_wall",
+    "reimaginingpotatoes:charred_baked_potato_bricks",
+    "reimaginingpotatoes:charred_baked_potato_brick_slab",
+    "reimaginingpotatoes:charred_baked_potato_brick_stairs",
+    "reimaginingpotatoes:charred_baked_potato_brick_wall",
+    "reimaginingpotatoes:baked_potato_bricks",
+    "reimaginingpotatoes:baked_potato_brick_slab",
+    "reimaginingpotatoes:baked_potato_brick_stairs",
+    "reimaginingpotatoes:baked_potato_brick_wall"
+  ]
+}

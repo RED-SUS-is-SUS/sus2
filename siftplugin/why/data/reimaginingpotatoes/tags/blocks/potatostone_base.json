@@ -1,0 +1,25 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:peelgrass_block",
+    "reimaginingpotatoes:corrupted_peelgrass_block",
+    "reimaginingpotatoes:gravtater",
+    "reimaginingpotatoes:terredepomme",
+    "reimaginingpotatoes:potato_peels_block",
+    "reimaginingpotatoes:orange_potato_peels_block",
+    "reimaginingpotatoes:magenta_potato_peels_block",
+    "reimaginingpotatoes:light_blue_potato_peels_block",
+    "reimaginingpotatoes:yellow_potato_peels_block",
+    "reimaginingpotatoes:lime_potato_peels_block",
+    "reimaginingpotatoes:pink_potato_peels_block",
+    "reimaginingpotatoes:gray_potato_peels_block",
+    "reimaginingpotatoes:light_gray_potato_peels_block",
+    "reimaginingpotatoes:cyan_potato_peels_block",
+    "reimaginingpotatoes:purple_potato_peels_block",
+    "reimaginingpotatoes:blue_potato_peels_block",
+    "reimaginingpotatoes:brown_potato_peels_block",
+    "reimaginingpotatoes:green_potato_peels_block",
+    "reimaginingpotatoes:red_potato_peels_block",
+    "reimaginingpotatoes:black_potato_peels_block"
+  ]
+}

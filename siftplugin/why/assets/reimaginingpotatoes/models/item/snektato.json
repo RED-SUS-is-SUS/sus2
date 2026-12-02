@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "reimaginingpotatoes:item/snektato"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "hidden": 1
+      },
+      "model": "minecraft:item/potato"
+    }
+  ]
+}

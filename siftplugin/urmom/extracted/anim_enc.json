@@ -1,0 +1,18 @@
+{
+  "freeLayers": [
+    "hat",
+    "right_pants_leg",
+    "jacket",
+    "left_sleeve",
+    "right_sleeve",
+    "left_pants_leg"
+  ],
+  "defaultValues": {
+    "left_sleeve": false,
+    "right_sleeve": false,
+    "left_pants_leg": false,
+    "jacket": false,
+    "hat": false,
+    "right_pants_leg": false
+  }
+}

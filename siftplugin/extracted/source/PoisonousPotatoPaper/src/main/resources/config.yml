@@ -1,0 +1,64 @@
+# PoisonousPotato 1.7.0 — Paper 26.1.2 / Java 25
+mcdonalds:
+  enabled: true
+  overworld-name: world
+  # These two values are hard rules. Changing them causes the plugin to reset them to these values.
+  max-sites: 3
+  spawn-radius: 5000
+  blocks-per-tick: 350
+  # The restaurant is anchored at the bottom of the generated Ancient City bounding box.
+  # Every block in the uploaded 32x12x38 volume, including air, is applied.
+
+boss:
+  lukes-mom:
+    max-health: 250.0
+    attack-damage: 18.0
+    follow-range: 48.0
+    boss-bar-view-distance: 64.0
+
+dimensions:
+  potato:
+    # New chunks use a deterministic five-region floating-island generator.
+    # Back up and rename an old world_potato folder to regenerate all terrain.
+    world-name: world_potato
+    display-name: Poisonous Potato Isles
+    seed: 651234
+    border-size: 12000.0
+    mobs:
+      enabled: true
+      max-nearby: 10
+  sift:
+    # New chunks use the Mielon's The Sift-inspired generator, independent weather cycle, and plugin-controlled mobs.
+    # Previously saved vanilla chunks are not regenerated; back up and rename the old folder for a fresh map.
+    world-name: world_the_sift
+    display-name: The Sift
+    seed: 982451
+    border-size: 12000.0
+    mobs:
+      enabled: true
+      max-nearby: 6
+
+travel:
+  max-return-depth: 16
+  fallback-world: world
+
+items:
+  fries:
+    recipe-enabled: true
+  sift-shake:
+    recipe-enabled: true
+  sift-compass:
+    recipe-enabled: true
+
+# Set apply-item-models to true only after installing the matching resource pack.
+resource-pack:
+  # Leave false when ItemsAdder is installed: ItemsAdder owns item_model definitions.
+  # When ItemsAdder is absent, set true only if using the legacy standalone resource-pack starter.
+  apply-item-models: false
+
+itemsadder:
+  enabled: true
+  namespace: poisonouspotato
+  use-custom-items: true
+  use-custom-blocks: true
+  use-custom-entities: true

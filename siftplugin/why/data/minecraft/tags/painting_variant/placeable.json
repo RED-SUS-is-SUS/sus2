@@ -1,0 +1,33 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "reimaginingpotatoes:poisonous_potato",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:mr_potato",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:abstractato",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:burning_potato",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:ubiquitato",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:ceci",
+      "required": false
+    },
+    {
+      "id": "reimaginingpotatoes:potatoe",
+      "required": false
+    }
+  ]
+}

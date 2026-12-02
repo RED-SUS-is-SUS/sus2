@@ -1,0 +1,10 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:poison_farmland",
+    "minecraft:farmland",
+    "reimaginingpotatoes:corrupted_peelgrass_block",
+    "reimaginingpotatoes:peelgrass_block",
+    "reimaginingpotatoes:gravtater"
+  ]
+}

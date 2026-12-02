@@ -1,0 +1,149 @@
+# TEMPLATE ONLY — export the matching .iaentitymodel files from Blockbench first,
+# then copy this file into configs/entities.yml. Model folders are under models/entity/<id>.
+info:
+  namespace: poisonouspotato
+
+entities:
+  batato:
+    display_name: "Batato"
+    type: BAT
+    model_folder: entity/batato
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  poisonous_potato_zombie:
+    display_name: "Poisonous Zombie"
+    type: HUSK
+    model_folder: entity/poisonous_potato_zombie
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  toxifin_slab:
+    display_name: "Toxifin Slab"
+    type: GUARDIAN
+    model_folder: entity/toxifin_slab
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  plaguewhale_slab:
+    display_name: "Plaguewhale Slab"
+    type: ELDER_GUARDIAN
+    model_folder: entity/plaguewhale_slab
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  mega_spud:
+    display_name: "Mega Spud"
+    type: RAVAGER
+    model_folder: entity/mega_spud
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  monarch:
+    display_name: "Monarch"
+    type: PHANTOM
+    model_folder: entity/monarch
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  blub:
+    display_name: "Blub"
+    type: RABBIT
+    model_folder: entity/blub
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  nuzzle:
+    display_name: "Nuzzle"
+    type: SHEEP
+    model_folder: entity/nuzzle
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  slabber:
+    display_name: "Slabber"
+    type: SLIME
+    model_folder: entity/slabber
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  singer:
+    display_name: "Singer"
+    type: VILLAGER
+    model_folder: entity/singer
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  echo_golem:
+    display_name: "Echo Golem"
+    type: IRON_GOLEM
+    model_folder: entity/echo_golem
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  sifter_seedling:
+    display_name: "Sifter Seedling"
+    type: HUSK
+    model_folder: entity/sifter_seedling
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  sifter_nester:
+    display_name: "Sifter Nester"
+    type: CAVE_SPIDER
+    model_folder: entity/sifter_nester
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  sifter_pollinator:
+    display_name: "Sifter Pollinator"
+    type: BEE
+    model_folder: entity/sifter_pollinator
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  stalker:
+    display_name: "Stalker"
+    type: HUSK
+    model_folder: entity/stalker
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  scavenger:
+    display_name: "Scavenger"
+    type: CAVE_SPIDER
+    model_folder: entity/scavenger
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  dark_sniffer:
+    display_name: "Dark Sniffer"
+    type: SNIFFER
+    model_folder: entity/dark_sniffer
+    silent: true
+    can_sun_burn: false
+    max_health: 20
+
+  lukes_mom:
+    display_name: "Lukes Mom"
+    type: RAVAGER
+    model_folder: entity/lukes_mom
+    silent: true
+    can_sun_burn: false
+    max_health: 20

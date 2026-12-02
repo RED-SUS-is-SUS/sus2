@@ -1,0 +1,94 @@
+{
+  "duration": 400,
+  "frames": [
+    {
+      "components": [
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.5,
+            "z": 1.5
+          },
+          "rotation": {
+            "x": 15.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 1359677307814618880
+        },
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.5,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 350.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": false,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 0
+        },
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 350.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": true,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 6428970825760388096
+        },
+        {
+          "color": "0",
+          "pos": {
+            "x": 0.0,
+            "y": 0.5,
+            "z": 0.0
+          },
+          "rotation": {
+            "x": 350.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "show": false,
+          "scale": {
+            "x": 1.0,
+            "y": 1.0,
+            "z": 1.0
+          },
+          "storeID": 0
+        }
+      ]
+    }
+  ],
+  "interpolator": "poly_loop",
+  "loop": false,
+  "name": "",
+  "priority": 0,
+  "additive": true
+}

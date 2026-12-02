@@ -1,0 +1,39 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "poisonous_potato_slices": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:poisonous_potato_slices"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.craft_poisonous_potato_slices.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_potato_slices"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.craft_poisonous_potato_slices.title"
+    }
+  },
+  "requirements": [
+    [
+      "poisonous_potato_slices"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:smelting",
+  "category": "blocks",
+  "cookingtime": 20,
+  "experience": 0.01,
+  "ingredient": [
+    {
+      "item": "reimaginingpotatoes:baked_potato_bricks"
+    },
+    {
+      "item": "reimaginingpotatoes:expired_baked_potato_bricks"
+    }
+  ],
+  "result": "reimaginingpotatoes:charred_baked_potato_bricks"
+}

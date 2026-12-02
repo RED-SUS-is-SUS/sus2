@@ -1,0 +1,1028 @@
+info:
+  namespace: poisonouspotato
+
+items:
+  overgrown_willow_button:
+    name: "Overgrown Willow Button"
+    graphics:
+      texture: block/overgrown_willow_button
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_door:
+    name: "Overgrown Willow Door"
+    graphics:
+      texture: block/overgrown_willow_door
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_fence:
+    name: "Overgrown Willow Fence"
+    graphics:
+      texture: block/overgrown_willow_fence
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_fence_gate:
+    name: "Overgrown Willow Fence Gate"
+    graphics:
+      texture: block/overgrown_willow_fence_gate
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_hanging_sign:
+    name: "Overgrown Willow Hanging Sign"
+    graphics:
+      texture: block/overgrown_willow_hanging_sign
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_leaves:
+    name: "Overgrown Willow Leaves"
+    graphics:
+      model: block/overgrown_willow_leaves
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_log:
+    name: "Overgrown Willow Log"
+    graphics:
+      texture: block/overgrown_willow_log
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_planks:
+    name: "Overgrown Willow Planks"
+    graphics:
+      texture: block/overgrown_willow_planks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_pressure_plate:
+    name: "Overgrown Willow Pressure Plate"
+    graphics:
+      texture: block/overgrown_willow_pressure_plate
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_roots:
+    name: "Overgrown Willow Roots"
+    graphics:
+      model: block/overgrown_willow_roots
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_sapling:
+    name: "Overgrown Willow Sapling"
+    graphics:
+      model: block/overgrown_willow_sapling
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_shelf:
+    name: "Overgrown Willow Shelf"
+    graphics:
+      texture: block/overgrown_willow_shelf
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_sign:
+    name: "Overgrown Willow Sign"
+    graphics:
+      texture: block/overgrown_willow_sign
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_slab:
+    name: "Overgrown Willow Slab"
+    graphics:
+      texture: block/overgrown_willow_slab
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_stairs:
+    name: "Overgrown Willow Stairs"
+    graphics:
+      texture: block/overgrown_willow_stairs
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_stripped_log:
+    name: "Overgrown Willow Stripped Log"
+    graphics:
+      texture: block/overgrown_willow_stripped_log
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_stripped_wood:
+    name: "Overgrown Willow Stripped Wood"
+    graphics:
+      texture: block/overgrown_willow_stripped_wood
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_trapdoor:
+    name: "Overgrown Willow Trapdoor"
+    graphics:
+      texture: block/overgrown_willow_trapdoor
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_vines:
+    name: "Overgrown Willow Vines"
+    graphics:
+      model: block/overgrown_willow_vines
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  overgrown_willow_wood:
+    name: "Overgrown Willow Wood"
+    graphics:
+      texture: block/overgrown_willow_wood
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_baked_potato_bricks:
+    name: "Baked Bricks"
+    graphics:
+      texture: block/potato_baked_potato_bricks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_battery:
+    name: "Battery"
+    graphics:
+      texture: block/potato_battery
+    behaviours:
+      block:
+        placed_model:
+          type: ENTITY
+          break_particles: BLOCK
+        fallback_vanilla_block: REDSTONE_BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_block:
+    name: "Block"
+    graphics:
+      texture: block/potato_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_bud:
+    name: "Bud"
+    graphics:
+      model: block/potato_bud
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_button:
+    name: "Button"
+    graphics:
+      texture: block/potato_button
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_compressed_block:
+    name: "Compressed Block"
+    graphics:
+      texture: block/potato_compressed_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_corrupted_peelgrass:
+    name: "Corrupted Peelgrass"
+    graphics:
+      model: block/potato_corrupted_peelgrass
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_door:
+    name: "Door"
+    graphics:
+      texture: block/potato_door
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_double_compressed_block:
+    name: "Double Compressed Block"
+    graphics:
+      texture: block/potato_double_compressed_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_fence:
+    name: "Fence"
+    graphics:
+      texture: block/potato_fence
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_fence_gate:
+    name: "Fence Gate"
+    graphics:
+      texture: block/potato_fence_gate
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_floatato:
+    name: "Floatato"
+    graphics:
+      texture: block/potato_floatato
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_flower:
+    name: "Flower"
+    graphics:
+      model: block/potato_flower
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_frying_table:
+    name: "Frying Table"
+    graphics:
+      texture: block/potato_frying_table
+    behaviours:
+      block:
+        placed_model:
+          type: ENTITY
+          break_particles: BLOCK
+        fallback_vanilla_block: POLISHED_ANDESITE
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_gravtater:
+    name: "Gravtater"
+    graphics:
+      texture: block/potato_gravtater
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_hash_well:
+    name: "Hash Well"
+    graphics:
+      texture: block/potato_hash_well
+    behaviours:
+      block:
+        placed_model:
+          type: ENTITY
+          break_particles: BLOCK
+        fallback_vanilla_block: DEEPSLATE_BRICKS
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_leaves:
+    name: "Leaves"
+    graphics:
+      model: block/potato_leaves
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_log:
+    name: "Log"
+    graphics:
+      texture: block/potato_log
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_path:
+    name: "Path"
+    graphics:
+      texture: block/potato_path
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_pedestal:
+    name: "Pedestal"
+    graphics:
+      texture: block/potato_pedestal
+    behaviours:
+      block:
+        placed_model:
+          type: ENTITY
+          break_particles: BLOCK
+        fallback_vanilla_block: CHISELED_STONE_BRICKS
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_peelgrass:
+    name: "Peelgrass"
+    graphics:
+      model: block/potato_peelgrass
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_planks:
+    name: "Planks"
+    graphics:
+      texture: block/potato_planks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_poison_farmland:
+    name: "Poison Farmland"
+    graphics:
+      texture: block/potato_poison_farmland
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_poison_path:
+    name: "Poison Path"
+    graphics:
+      texture: block/potato_poison_path
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_pressure_plate:
+    name: "Pressure Plate"
+    graphics:
+      texture: block/potato_pressure_plate
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_quadruple_compressed_block:
+    name: "Quadruple Compressed Block"
+    graphics:
+      texture: block/potato_quadruple_compressed_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_refinery:
+    name: "Refinery"
+    graphics:
+      texture: block/potato_refinery
+    behaviours:
+      block:
+        placed_model:
+          type: ENTITY
+          break_particles: BLOCK
+        fallback_vanilla_block: POLISHED_BLACKSTONE
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_slab:
+    name: "Slab"
+    graphics:
+      texture: block/potato_slab
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_sprout:
+    name: "Sprout"
+    graphics:
+      model: block/potato_sprout
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_stairs:
+    name: "Stairs"
+    graphics:
+      texture: block/potato_stairs
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_stripped_log:
+    name: "Stripped Log"
+    graphics:
+      texture: block/potato_stripped_log
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_stripped_wood:
+    name: "Stripped Wood"
+    graphics:
+      texture: block/potato_stripped_wood
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_taterstone:
+    name: "Taterstone"
+    graphics:
+      texture: block/potato_taterstone
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_terre_de_pomme:
+    name: "Terre De Pomme"
+    graphics:
+      texture: block/potato_terre_de_pomme
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_trapdoor:
+    name: "Trapdoor"
+    graphics:
+      texture: block/potato_trapdoor
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_triple_compressed_block:
+    name: "Triple Compressed Block"
+    graphics:
+      texture: block/potato_triple_compressed_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  potato_wood:
+    name: "Wood"
+    graphics:
+      texture: block/potato_wood
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_chiseled_soulshale:
+    name: "Chiseled Soulshale"
+    graphics:
+      texture: block/sift_block_chiseled_soulshale
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_ichor_snow:
+    name: "Ichor Snow"
+    graphics:
+      texture: block/sift_block_ichor_snow
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_ichor_snow_block:
+    name: "Ichor Snow Block"
+    graphics:
+      texture: block/sift_block_ichor_snow_block
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_polished_soulshale:
+    name: "Polished Soulshale"
+    graphics:
+      texture: block/sift_block_polished_soulshale
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_siftslate:
+    name: "Siftslate"
+    graphics:
+      texture: block/sift_block_siftslate
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_soulshale:
+    name: "Soulshale"
+    graphics:
+      texture: block/sift_block_soulshale
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_soulshale_bricks:
+    name: "Soulshale Bricks"
+    graphics:
+      texture: block/sift_block_soulshale_bricks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_soulshale_slab:
+    name: "Soulshale Slab"
+    graphics:
+      texture: block/sift_block_soulshale_slab
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_soulshale_stairs:
+    name: "Soulshale Stairs"
+    graphics:
+      texture: block/sift_block_soulshale_stairs
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_block_soulshale_wall:
+    name: "Soulshale Wall"
+    graphics:
+      texture: block/sift_block_soulshale_wall
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_dry_healthy_sculk:
+    name: "Dry Healthy Sculk"
+    graphics:
+      model: block/sift_plant_dry_healthy_sculk
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_dry_healthy_sculk_growth:
+    name: "Dry Healthy Sculk Growth"
+    graphics:
+      model: block/sift_plant_dry_healthy_sculk_growth
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_dry_healthy_sculk_sprouts:
+    name: "Dry Healthy Sculk Sprouts"
+    graphics:
+      model: block/sift_plant_dry_healthy_sculk_sprouts
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_healthy_sculk:
+    name: "Healthy Sculk"
+    graphics:
+      model: block/sift_plant_healthy_sculk
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_healthy_sculk_sprouts:
+    name: "Healthy Sculk Sprouts"
+    graphics:
+      model: block/sift_plant_healthy_sculk_sprouts
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_overgrown_chard:
+    name: "Overgrown Chard"
+    graphics:
+      model: block/sift_plant_overgrown_chard
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_overgrown_fronds:
+    name: "Overgrown Fronds"
+    graphics:
+      model: block/sift_plant_overgrown_fronds
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_overgrown_hanging_roots:
+    name: "Overgrown Hanging Roots"
+    graphics:
+      model: block/sift_plant_overgrown_hanging_roots
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_overgrown_lotus:
+    name: "Overgrown Lotus"
+    graphics:
+      model: block/sift_plant_overgrown_lotus
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_overgrown_stalks:
+    name: "Overgrown Stalks"
+    graphics:
+      model: block/sift_plant_overgrown_stalks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_sculkflower:
+    name: "Sculkflower"
+    graphics:
+      model: block/sift_plant_sculkflower
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_siftslate_growth:
+    name: "Siftslate Growth"
+    graphics:
+      model: block/sift_plant_siftslate_growth
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_siftslate_hanging_roots:
+    name: "Siftslate Hanging Roots"
+    graphics:
+      model: block/sift_plant_siftslate_hanging_roots
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_siftslate_stalks:
+    name: "Siftslate Stalks"
+    graphics:
+      model: block/sift_plant_siftslate_stalks
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_sunburst_plant:
+    name: "Sunburst Plant"
+    graphics:
+      model: block/sift_plant_sunburst_plant
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_plant_whisperbloom:
+    name: "Whisperbloom"
+    graphics:
+      model: block/sift_plant_whisperbloom
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_TRANSPARENT
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_storage_charoite:
+    name: "Charoite"
+    graphics:
+      texture: block/sift_storage_charoite
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0
+
+  sift_storage_siftite:
+    name: "Siftite"
+    graphics:
+      texture: block/sift_storage_siftite
+    behaviours:
+      block:
+        placed_model:
+          type: REAL_NOTE
+          break_particles: BLOCK
+        drop_when_mined: true
+        hardness: 2.0

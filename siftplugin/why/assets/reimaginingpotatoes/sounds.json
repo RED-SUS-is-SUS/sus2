@@ -1,0 +1,582 @@
+{
+  "entity.potato.chips": {
+    "category": "entity",
+    "sounds": [
+      "reimaginingpotatoes:chips/eat_chips_1",
+      "reimaginingpotatoes:chips/eat_chips_2",
+      "reimaginingpotatoes:chips/eat_chips_3",
+      "reimaginingpotatoes:chips/eat_chips_4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.chips"
+  },
+  "entity.potato.peel": {
+    "category": "entity",
+    "sounds": [
+      "reimaginingpotatoes:peel/peel_1",
+      "reimaginingpotatoes:peel/peel_2",
+      "reimaginingpotatoes:peel/peel_3",
+      "reimaginingpotatoes:peel/peel_4",
+      "reimaginingpotatoes:peel/peel_5",
+      "reimaginingpotatoes:peel/peel_6"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.chips"
+  },
+  "block.potone.break": {
+    "sounds": [
+      "reimaginingpotatoes:potone/break1",
+      "reimaginingpotatoes:potone/break2",
+      "reimaginingpotatoes:potone/break3",
+      "reimaginingpotatoes:potone/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.potone.fall": {
+    "sounds": [
+      "reimaginingpotatoes:potone/step1",
+      "reimaginingpotatoes:potone/step2",
+      "reimaginingpotatoes:potone/step3",
+      "reimaginingpotatoes:potone/step4",
+      "reimaginingpotatoes:potone/step5",
+      "reimaginingpotatoes:potone/step6"
+    ]
+  },
+  "block.potone.hit": {
+    "sounds": [
+      "reimaginingpotatoes:potone/step1",
+      "reimaginingpotatoes:potone/step2",
+      "reimaginingpotatoes:potone/step3",
+      "reimaginingpotatoes:potone/step4",
+      "reimaginingpotatoes:potone/step5",
+      "reimaginingpotatoes:potone/step6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.potone.place": {
+    "sounds": [
+      "reimaginingpotatoes:potone/break1",
+      "reimaginingpotatoes:potone/break2",
+      "reimaginingpotatoes:potone/break3",
+      "reimaginingpotatoes:potone/break4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.potone.step": {
+    "sounds": [
+      "reimaginingpotatoes:potone/step1",
+      "reimaginingpotatoes:potone/step2",
+      "reimaginingpotatoes:potone/step3",
+      "reimaginingpotatoes:potone/step4",
+      "reimaginingpotatoes:potone/step5",
+      "reimaginingpotatoes:potone/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.terredepomme.break": {
+    "sounds": [
+      "reimaginingpotatoes:terredepomme/break1",
+      "reimaginingpotatoes:terredepomme/break2",
+      "reimaginingpotatoes:terredepomme/break3",
+      "reimaginingpotatoes:terredepomme/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.terredepomme.fall": {
+    "sounds": [
+      "reimaginingpotatoes:terredepomme/step1",
+      "reimaginingpotatoes:terredepomme/step2",
+      "reimaginingpotatoes:terredepomme/step3",
+      "reimaginingpotatoes:terredepomme/step4",
+      "reimaginingpotatoes:terredepomme/step5"
+    ]
+  },
+  "block.terredepomme.hit": {
+    "sounds": [
+      "reimaginingpotatoes:terredepomme/step1",
+      "reimaginingpotatoes:terredepomme/step2",
+      "reimaginingpotatoes:terredepomme/step3",
+      "reimaginingpotatoes:terredepomme/step4",
+      "reimaginingpotatoes:terredepomme/step5"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.terredepomme.place": {
+    "sounds": [
+      "reimaginingpotatoes:terredepomme/break1",
+      "reimaginingpotatoes:terredepomme/break2",
+      "reimaginingpotatoes:terredepomme/break3",
+      "reimaginingpotatoes:terredepomme/break4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.terredepomme.step": {
+    "sounds": [
+      "reimaginingpotatoes:terredepomme/step1",
+      "reimaginingpotatoes:terredepomme/step2",
+      "reimaginingpotatoes:terredepomme/step3",
+      "reimaginingpotatoes:terredepomme/step4",
+      "reimaginingpotatoes:terredepomme/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.gravtater.break": {
+    "sounds": [
+      "reimaginingpotatoes:gravtater/break1",
+      "reimaginingpotatoes:gravtater/break2",
+      "reimaginingpotatoes:gravtater/break3",
+      "reimaginingpotatoes:gravtater/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.gravtater.fall": {
+    "sounds": [
+      "reimaginingpotatoes:gravtater/step1",
+      "reimaginingpotatoes:gravtater/step2",
+      "reimaginingpotatoes:gravtater/step3",
+      "reimaginingpotatoes:gravtater/step4"
+    ]
+  },
+  "block.gravtater.hit": {
+    "sounds": [
+      "reimaginingpotatoes:gravtater/step1",
+      "reimaginingpotatoes:gravtater/step2",
+      "reimaginingpotatoes:gravtater/step3",
+      "reimaginingpotatoes:gravtater/step4"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.gravtater.place": {
+    "sounds": [
+      "reimaginingpotatoes:gravtater/break1",
+      "reimaginingpotatoes:gravtater/break2",
+      "reimaginingpotatoes:gravtater/break3",
+      "reimaginingpotatoes:gravtater/break4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.gravtater.step": {
+    "sounds": [
+      "reimaginingpotatoes:gravtater/step1",
+      "reimaginingpotatoes:gravtater/step2",
+      "reimaginingpotatoes:gravtater/step3",
+      "reimaginingpotatoes:gravtater/step4"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.potato_battery.zap": {
+    "sounds": [
+      "minecraft:ambient/nether/basalt_deltas/click1",
+      "minecraft:ambient/nether/basalt_deltas/click2",
+      "minecraft:ambient/nether/basalt_deltas/click3",
+      "minecraft:ambient/nether/basalt_deltas/click4",
+      "minecraft:ambient/nether/basalt_deltas/click5"
+    ]
+  },
+  "block.corrupted_peelgrass_block.break": {
+    "sounds": [
+      "reimaginingpotatoes:corrupted_peelgrass_block/break1",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break2",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break3",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break4",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break5",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break6"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.corrupted_peelgrass_block.fall": {
+    "sounds": [
+      "reimaginingpotatoes:corrupted_peelgrass_block/step1",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step2",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step3",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step4",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step5",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step6"
+    ]
+  },
+  "block.corrupted_peelgrass_block.hit": {
+    "sounds": [
+      "reimaginingpotatoes:corrupted_peelgrass_block/step1",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step2",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step3",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step4",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step5",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.corrupted_peelgrass_block.place": {
+    "sounds": [
+      "reimaginingpotatoes:corrupted_peelgrass_block/break1",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break2",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break3",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break4",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break5",
+      "reimaginingpotatoes:corrupted_peelgrass_block/break6"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.corrupted_peelgrass_block.step": {
+    "sounds": [
+      "reimaginingpotatoes:corrupted_peelgrass_block/step1",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step2",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step3",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step4",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step5",
+      "reimaginingpotatoes:corrupted_peelgrass_block/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+  "block.peelgrass_block.break": {
+    "sounds": [
+      "reimaginingpotatoes:peelgrass_block/break1",
+      "reimaginingpotatoes:peelgrass_block/break2",
+      "reimaginingpotatoes:peelgrass_block/break3",
+      "reimaginingpotatoes:peelgrass_block/break4"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "block.peelgrass_block.fall": {
+    "sounds": [
+      "reimaginingpotatoes:peelgrass_block/step1",
+      "reimaginingpotatoes:peelgrass_block/step2",
+      "reimaginingpotatoes:peelgrass_block/step3",
+      "reimaginingpotatoes:peelgrass_block/step4",
+      "reimaginingpotatoes:peelgrass_block/step5",
+      "reimaginingpotatoes:peelgrass_block/step6"
+    ]
+  },
+  "block.peelgrass_block.hit": {
+    "sounds": [
+      "reimaginingpotatoes:peelgrass_block/step1",
+      "reimaginingpotatoes:peelgrass_block/step2",
+      "reimaginingpotatoes:peelgrass_block/step3",
+      "reimaginingpotatoes:peelgrass_block/step4",
+      "reimaginingpotatoes:peelgrass_block/step5",
+      "reimaginingpotatoes:peelgrass_block/step6"
+    ],
+    "subtitle": "subtitles.block.generic.hit"
+  },
+  "block.peelgrass_block.place": {
+    "sounds": [
+      "reimaginingpotatoes:peelgrass_block/break1",
+      "reimaginingpotatoes:peelgrass_block/break2",
+      "reimaginingpotatoes:peelgrass_block/break3",
+      "reimaginingpotatoes:peelgrass_block/break4"
+    ],
+    "subtitle": "subtitles.block.generic.place"
+  },
+  "block.peelgrass_block.step": {
+    "sounds": [
+      "reimaginingpotatoes:peelgrass_block/step1",
+      "reimaginingpotatoes:peelgrass_block/step2",
+      "reimaginingpotatoes:peelgrass_block/step3",
+      "reimaginingpotatoes:peelgrass_block/step4",
+      "reimaginingpotatoes:peelgrass_block/step5",
+      "reimaginingpotatoes:peelgrass_block/step6"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+
+  "entity.plaguewhale.ambient": {
+    "sounds": [
+      "reimaginingpotatoes:plaguewhale/elder_idle1",
+      "reimaginingpotatoes:plaguewhale/elder_idle2",
+      "reimaginingpotatoes:plaguewhale/elder_idle3",
+      "reimaginingpotatoes:plaguewhale/elder_idle4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.ambient"
+  },
+  "entity.plaguewhale.ambient_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_idle1",
+      "reimaginingpotatoes:toxifin/land_idle2",
+      "reimaginingpotatoes:toxifin/land_idle3",
+      "reimaginingpotatoes:toxifin/land_idle4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.ambient_land"
+  },
+  "entity.plaguewhale.death": {
+    "sounds": [
+      "reimaginingpotatoes:plaguewhale/elder_death"
+    ],
+    "subtitle": "subtitles.entity.plaguewhale.death"
+  },
+  "entity.plaguewhale.death_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_death"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.death"
+  },
+  "entity.plaguewhale.flop": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/flop1",
+      "reimaginingpotatoes:toxifin/flop2",
+      "reimaginingpotatoes:toxifin/flop3",
+      "reimaginingpotatoes:toxifin/flop4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.flop"
+  },
+  "entity.plaguewhale.hurt": {
+    "sounds": [
+      "reimaginingpotatoes:plaguewhale/elder_hit1",
+      "reimaginingpotatoes:plaguewhale/elder_hit2",
+      "reimaginingpotatoes:plaguewhale/elder_hit3",
+      "reimaginingpotatoes:plaguewhale/elder_hit4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.hurt"
+  },
+  "entity.plaguewhale.hurt_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_hit1",
+      "reimaginingpotatoes:toxifin/land_hit2",
+      "reimaginingpotatoes:toxifin/land_hit3",
+      "reimaginingpotatoes:toxifin/land_hit4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.plaguewhale.hurt"
+  },
+
+
+  "entity.zombie_potato.ambient": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/say1",
+      "reimaginingpotatoes:zombie_potato/say2",
+      "reimaginingpotatoes:zombie_potato/say3"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.zombie_potato.ambient"
+  },
+  "entity.zombie_potato.attack_iron_door": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/metal1",
+      "reimaginingpotatoes:zombie_potato/metal2",
+      "reimaginingpotatoes:zombie_potato/metal3"
+    ],
+    "subtitle": "subtitles.block.generic.break"
+  },
+  "entity.zombie_potato.death": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/death"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.zombie_potato.death"
+  },
+  "entity.zombie_potato.hurt": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/hurt1",
+      "reimaginingpotatoes:zombie_potato/hurt2"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.zombie_potato.hurt"
+  },
+  "entity.zombie_potato.infect": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/infect"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.zombie_potato.infect"
+  },
+  "entity.zombie_potato.step": {
+    "sounds": [
+      "reimaginingpotatoes:zombie_potato/step1",
+      "reimaginingpotatoes:zombie_potato/step2",
+      "reimaginingpotatoes:zombie_potato/step3",
+      "reimaginingpotatoes:zombie_potato/step4",
+      "reimaginingpotatoes:zombie_potato/step5"
+    ],
+    "subtitle": "subtitles.block.generic.footsteps"
+  },
+
+
+
+  "entity.toxifin.ambient": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:toxifin/ambient1",
+        "volume": 0.1
+      },
+      {
+        "name": "reimaginingpotatoes:toxifin/ambient2",
+        "volume": 0.1
+      },
+      {
+        "name": "reimaginingpotatoes:toxifin/ambient3",
+        "volume": 0.1
+      },
+      {
+        "name": "reimaginingpotatoes:toxifin/ambient4",
+        "volume": 0.1
+      }
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.ambient"
+  },
+  "entity.toxifin.ambient_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_idle1",
+      "reimaginingpotatoes:toxifin/land_idle2",
+      "reimaginingpotatoes:toxifin/land_idle3",
+      "reimaginingpotatoes:toxifin/land_idle4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.ambient_land"
+  },
+  "entity.toxifin.attack": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/attack_loop"
+    ],
+    "subtitle": "subtitles.entity.toxifin.attack"
+  },
+  "entity.toxifin.death": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/death"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.death"
+  },
+  "entity.toxifin.death_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_death"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.death"
+  },
+  "entity.toxifin.flop": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/flop1",
+      "reimaginingpotatoes:toxifin/flop2",
+      "reimaginingpotatoes:toxifin/flop3",
+      "reimaginingpotatoes:toxifin/flop4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.flop"
+  },
+  "entity.toxifin.hurt": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/hit1",
+      "reimaginingpotatoes:toxifin/hit2",
+      "reimaginingpotatoes:toxifin/hit3",
+      "reimaginingpotatoes:toxifin/hit4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.hurt"
+  },
+  "entity.toxifin.hurt_land": {
+    "sounds": [
+      "reimaginingpotatoes:toxifin/land_hit1",
+      "reimaginingpotatoes:toxifin/land_hit2",
+      "reimaginingpotatoes:toxifin/land_hit3",
+      "reimaginingpotatoes:toxifin/land_hit4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.toxifin.hurt"
+  },
+
+
+  "entity.megaspud.death": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/death"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.death"
+  },
+  "entity.megaspud.hurt": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/hurt1",
+      "reimaginingpotatoes:megaspud/hurt2",
+      "reimaginingpotatoes:megaspud/hurt3",
+      "reimaginingpotatoes:megaspud/hurt4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.hurt"
+  },
+  "entity.megaspud.idle": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/idle1",
+      "reimaginingpotatoes:megaspud/idle2",
+      "reimaginingpotatoes:megaspud/idle3",
+      "reimaginingpotatoes:megaspud/idle4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.idle"
+  },
+  "entity.megaspud.summon": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/summon"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.summon"
+  },
+  "entity.megaspud.fireball": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/fireball"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.fireball"
+  },
+  "entity.megaspud.jump": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/big1",
+      "reimaginingpotatoes:megaspud/big2",
+      "reimaginingpotatoes:megaspud/big3",
+      "reimaginingpotatoes:megaspud/big4"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.squish"
+  },
+  "entity.megaspud.jump_hi": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:megaspud/big1",
+        "pitch": 2.0
+      },
+      {
+        "name": "reimaginingpotatoes:megaspud/big2",
+        "pitch": 2.0
+      },
+      {
+        "name": "reimaginingpotatoes:megaspud/big3",
+        "pitch": 2.0
+      },
+      {
+        "name": "reimaginingpotatoes:megaspud/big4",
+        "pitch": 2.0
+      }
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.squish"
+  },
+  "entity.megaspud.upset": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/mega_spud"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.upset"
+  },
+  "entity.megaspud.challenge": {
+    "sounds": [
+      "reimaginingpotatoes:megaspud/boss_spawn"
+    ],
+    "subtitle": "subtitles.reimaginingpotatoes.entity.megaspud.challenge"
+  },
+  
+  "ambient.arboretum.loop": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:ambient/arboretum",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.corruption.loop": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:ambient/corruption",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.fields.loop": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:ambient/fields",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.hash.loop": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:ambient/hash",
+        "stream": true
+      }
+    ]
+  },
+  "ambient.wasteland.loop": {
+    "sounds": [
+      {
+        "name": "reimaginingpotatoes:ambient/wasteland",
+        "stream": true
+      }
+    ]
+  }
+}

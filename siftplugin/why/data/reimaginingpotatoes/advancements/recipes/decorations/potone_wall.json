@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_potone": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:potone"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "reimaginingpotatoes:potone_wall"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_potone",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "reimaginingpotatoes:potone_wall"
+    ]
+  },
+  "sends_telemetry_event": false
+}

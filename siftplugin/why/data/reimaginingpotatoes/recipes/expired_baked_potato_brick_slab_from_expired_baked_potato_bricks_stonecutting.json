@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "reimaginingpotatoes:expired_baked_potato_bricks"
+  },
+  "result": "reimaginingpotatoes:expired_baked_potato_brick_slab"
+}

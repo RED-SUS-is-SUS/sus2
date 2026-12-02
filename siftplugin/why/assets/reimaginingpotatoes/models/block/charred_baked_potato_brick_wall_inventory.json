@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/wall_inventory",
+  "textures": {
+    "wall": "reimaginingpotatoes:block/charred_baked_potato_bricks"
+  }
+}

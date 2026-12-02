@@ -1,0 +1,6 @@
+{
+  "parent": "reimaginingpotatoes:block/frying_table",
+  "textures": {
+    "frying_table": "reimaginingpotatoes:block/frying_table"
+  }
+}

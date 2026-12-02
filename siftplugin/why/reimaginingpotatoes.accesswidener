@@ -1,0 +1,41 @@
+accessWidener	v1	intermediary
+accessible	field	net/minecraft/class_1303	field_6162	Lnet/minecraft/class_1657;
+accessible	method	net/minecraft/class_2275	method_32765	(Lnet/minecraft/class_3611;)Z
+accessible	field	net/minecraft/class_465	field_2782	Lnet/minecraft/class_1799;
+accessible	field	net/minecraft/class_332	field_44657	Lnet/minecraft/class_4587;
+accessible	field	net/minecraft/class_437	field_22785	Lnet/minecraft/class_2561;
+mutable	field	net/minecraft/class_437	field_22785	Lnet/minecraft/class_2561;
+accessible	method	net/minecraft/class_1297	method_23314	()Lnet/minecraft/class_2338;
+accessible	method	net/minecraft/class_3972$class_3973	<init>	(Lnet/minecraft/class_3972$class_3973$class_3974;)V
+accessible	field	net/minecraft/class_1297	field_6011	Lnet/minecraft/class_2945;
+accessible	field	net/minecraft/class_1297	field_5991	Lnet/minecraft/class_2338;
+accessible	method	net/minecraft/class_3773	method_38691	(Lnet/minecraft/class_3773$class_6616;Ljava/lang/String;)Lnet/minecraft/class_3773;
+accessible	method	net/minecraft/class_6816	method_39732	(ILnet/minecraft/class_6797;)Ljava/util/List;
+accessible	method	net/minecraft/class_3781	<init>	(Lcom/mojang/datafixers/util/Either;Lnet/minecraft/class_6880;Lnet/minecraft/class_3785$class_3786;)V
+accessible	method	net/minecraft/class_5188	<init>	(Lcom/mojang/datafixers/util/Either;Lnet/minecraft/class_6880;Lnet/minecraft/class_3785$class_3786;)V
+accessible	method	net/minecraft/class_3195$class_7149	method_41619	(JLnet/minecraft/class_1923;)Lnet/minecraft/class_2919;
+accessible	field	net/minecraft/class_5294	field_24609	Lit/unimi/dsi/fastutil/objects/Object2ObjectMap;
+accessible	field	net/minecraft/class_5294	field_24610	[F
+accessible	method	net/minecraft/class_740	<init>	(Lnet/minecraft/class_638;DDD)V
+accessible	method	net/minecraft/class_1542	<init>	(Lnet/minecraft/class_1542;)V
+accessible	method	net/minecraft/class_1297	method_5631	(FF)Lnet/minecraft/class_243;
+accessible	method	net/minecraft/class_3887	method_23196	(Lnet/minecraft/class_583;Lnet/minecraft/class_583;Lnet/minecraft/class_2960;Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1309;FFFFFFFFF)V
+accessible	field	net/minecraft/class_161$class_162	field_44783	Z
+accessible	field	net/minecraft/class_1297	field_5963	Z
+accessible	field	net/minecraft/class_1297	field_5972	I
+accessible	method	net/minecraft/class_1297	method_5760	()V
+accessible	method	net/minecraft/class_1297	method_30076	()V
+accessible	method	net/minecraft/class_1297	method_30330	(Lnet/minecraft/class_3218;Lnet/minecraft/class_2338;ZLnet/minecraft/class_2784;)Ljava/util/Optional;
+accessible	method	net/minecraft/class_1297	method_30633	(Lnet/minecraft/class_2350$class_2351;Lnet/minecraft/class_5459$class_5460;)Lnet/minecraft/class_243;
+accessible	field	net/minecraft/class_3222	field_13985	Z
+accessible	field	net/minecraft/class_465	field_2792	I
+accessible	field	net/minecraft/class_465	field_2779	I
+accessible	method	net/minecraft/class_8055	method_48578	(Lnet/minecraft/class_7891;Lnet/minecraft/class_5321;Lnet/minecraft/class_1792;Lnet/minecraft/class_2583;F)V
+accessible	field	net/minecraft/class_1297	field_5974	Lnet/minecraft/class_5819;
+accessible	method	net/minecraft/class_287	method_43580	()V
+accessible	method	net/minecraft/class_1297	method_5710	(FF)V
+accessible	class	net/minecraft/class_638$class_5612
+accessible	class	net/minecraft/class_3218$class_5526
+accessible	method	net/minecraft/class_4604	method_23089	(DDDDDD)Z
+accessible	method	net/minecraft/class_3887	method_23199	(Lnet/minecraft/class_583;Lnet/minecraft/class_2960;Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1309;FFF)V
+accessible	field	net/minecraft/class_1928	field_9197	Ljava/util/Map;

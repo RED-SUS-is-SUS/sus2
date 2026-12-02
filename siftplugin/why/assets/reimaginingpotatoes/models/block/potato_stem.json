@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "reimaginingpotatoes:block/potato_stem_top",
+    "side": "reimaginingpotatoes:block/potato_stem"
+  }
+}

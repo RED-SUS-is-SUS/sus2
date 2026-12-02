@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "reimaginingpotatoes:block/resin_ore"
+  }
+}

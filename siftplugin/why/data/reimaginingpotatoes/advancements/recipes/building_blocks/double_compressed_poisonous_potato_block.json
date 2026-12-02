@@ -1,0 +1,35 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_compressed_poisonous_potato_block": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:compressed_poisonous_potato_block"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "has_the_recipe": {
+      "conditions": {
+        "recipe": "reimaginingpotatoes:double_compressed_poisonous_potato_block"
+      },
+      "trigger": "minecraft:recipe_unlocked"
+    }
+  },
+  "requirements": [
+    [
+      "has_compressed_poisonous_potato_block",
+      "has_the_recipe"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "reimaginingpotatoes:double_compressed_poisonous_potato_block"
+    ]
+  },
+  "sends_telemetry_event": false
+}

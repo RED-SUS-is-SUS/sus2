@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    {
+      "item": "reimaginingpotatoes:potato_stem"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "item": "reimaginingpotatoes:potato_planks"
+  }
+}

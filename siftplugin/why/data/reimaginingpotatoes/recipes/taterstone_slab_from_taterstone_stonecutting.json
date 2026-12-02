@@ -1,0 +1,8 @@
+{
+  "type": "minecraft:stonecutting",
+  "count": 2,
+  "ingredient": {
+    "item": "reimaginingpotatoes:taterstone"
+  },
+  "result": "reimaginingpotatoes:taterstone_slab"
+}

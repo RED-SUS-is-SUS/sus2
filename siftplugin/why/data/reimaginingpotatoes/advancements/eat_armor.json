@@ -1,0 +1,32 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "eat_armor": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:eat_armor"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.eat_armor.description"
+    },
+    "frame": "task",
+    "hidden": true,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_potato_chestplate",
+      "nbt": "{Damage:0}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.eat_armor.title"
+    }
+  },
+  "requirements": [
+    [
+      "eat_armor"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube_directional",
+  "textures": {
+    "down": "reimaginingpotatoes:block/floatater_side",
+    "east": "reimaginingpotatoes:block/floatater_side",
+    "north": "reimaginingpotatoes:block/floatater_front",
+    "particle": "reimaginingpotatoes:block/floatater_front",
+    "south": "reimaginingpotatoes:block/floatater_back",
+    "up": "reimaginingpotatoes:block/floatater_side",
+    "west": "reimaginingpotatoes:block/floatater_side"
+  }
+}

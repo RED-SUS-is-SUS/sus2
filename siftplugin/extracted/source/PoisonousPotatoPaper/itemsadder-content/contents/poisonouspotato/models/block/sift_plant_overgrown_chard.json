@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "poisonouspotato:block/sift_plant_overgrown_chard",
+    "particle": "poisonouspotato:block/sift_plant_overgrown_chard"
+  }
+}

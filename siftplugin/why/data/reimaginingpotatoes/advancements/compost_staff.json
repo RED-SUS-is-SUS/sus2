@@ -1,0 +1,31 @@
+{
+  "parent": "reimaginingpotatoes:rumble_plant",
+  "criteria": {
+    "compost_staff": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:compost_staff"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.good_plant.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_staff"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.good_plant.title"
+    }
+  },
+  "requirements": [
+    [
+      "compost_staff"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

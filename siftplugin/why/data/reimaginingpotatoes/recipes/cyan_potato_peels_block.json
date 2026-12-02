@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "reimaginingpotatoes:cyan_potato_peels"
+    }
+  },
+  "pattern": [
+    "PPP",
+    "PPP",
+    "PPP"
+  ],
+  "result": {
+    "item": "reimaginingpotatoes:cyan_potato_peels_block"
+  },
+  "show_notification": true
+}

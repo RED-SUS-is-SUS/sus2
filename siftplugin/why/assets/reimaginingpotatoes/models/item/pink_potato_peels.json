@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "reimaginingpotatoes:item/pink_potato_peels"
+  }
+}

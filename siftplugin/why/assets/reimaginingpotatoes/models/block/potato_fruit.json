@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "reimaginingpotatoes:block/potato_fruit_bottom",
+    "side": "reimaginingpotatoes:block/potato_fruit_side",
+    "top": "reimaginingpotatoes:block/potato_fruit_top"
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:potato_stem",
+    "reimaginingpotatoes:potato_planks",
+    "reimaginingpotatoes:potato_slab",
+    "reimaginingpotatoes:potato_pressure_plate",
+    "reimaginingpotatoes:potato_fence",
+    "reimaginingpotatoes:potato_fence_gate",
+    "reimaginingpotatoes:potato_button",
+    "reimaginingpotatoes:potato_door",
+    "reimaginingpotatoes:potato_trapdoor",
+    "reimaginingpotatoes:potato_sign",
+    "reimaginingpotatoes:potato_hanging_sign"
+  ]
+}

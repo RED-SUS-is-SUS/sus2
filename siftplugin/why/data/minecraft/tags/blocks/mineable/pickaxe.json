@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "reimaginingpotatoes:amber_block",
+    "reimaginingpotatoes:poisonous_potato_cutter",
+    "reimaginingpotatoes:floatater",
+    "reimaginingpotatoes:poisonous_potato_block",
+    "reimaginingpotatoes:compressed_poisonous_potato_block",
+    "reimaginingpotatoes:double_compressed_poisonous_potato_block",
+    "reimaginingpotatoes:triple_compressed_poisonous_potato_block",
+    "reimaginingpotatoes:quadruple_compressed_poisonous_potato_block",
+    "#reimaginingpotatoes:poisonous_potato_ores"
+  ]
+}

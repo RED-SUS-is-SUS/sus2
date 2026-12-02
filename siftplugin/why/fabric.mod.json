@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "id": "reimaginingpotatoes",
+  "version": "1.0.01",
+  "name": "Poisonous Potato Update",
+  "description": "Almost all the stuff from \u0027Poisonous Potato Update\u0027",
+  "authors": [
+    "Nine"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/reimagining-potatoes/"
+  },
+  "license": "GNU LESSER GENERAL PUBLIC LICENSE",
+  "icon": "assets/reimaginingpotatoes/logo.png",
+  "environment": "*",
+  "entrypoints": {
+    "fabric-datagen": [
+      "com.nine.reimaginingpotatoes.datagen.DataGenerator"
+    ],
+    "main": [
+      "com.nine.reimaginingpotatoes.ReimaginingPotatoes"
+    ],
+    "client": [
+      "com.nine.reimaginingpotatoes.ReimaginingPotatoesClient"
+    ],
+    "rei_client": [
+      "com.nine.reimaginingpotatoes.compat.rei.ReiSetup"
+    ],
+    "jei_mod_plugin": [
+      "com.nine.reimaginingpotatoes.compat.jei.JeiSetup"
+    ]
+  },
+  "accessWidener": "reimaginingpotatoes.accesswidener",
+  "mixins": [
+    "reimaginingpotatoes.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": "\u003e\u003d0.14.0",
+    "minecraft": "~1.20.1",
+    "java": "\u003e\u003d17",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "another-mod": "*"
+  },
+  "jars": [
+    {
+      "file": "META-INF/jars/mixinextras-fabric-0.3.2.jar"
+    }
+  ]
+}

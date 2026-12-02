@@ -1,0 +1,119 @@
+{
+  "parent": "reimaginingpotatoes:enter_the_potato",
+  "criteria": {
+    "reimaginingpotatoes:arboretum": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "reimaginingpotatoes:arboretum"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "reimaginingpotatoes:corruption": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "reimaginingpotatoes:corruption"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "reimaginingpotatoes:fields": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "reimaginingpotatoes:fields"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "reimaginingpotatoes:hash": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "reimaginingpotatoes:hash"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    },
+    "reimaginingpotatoes:wasteland": {
+      "conditions": {
+        "player": [
+          {
+            "condition": "minecraft:entity_properties",
+            "entity": "this",
+            "predicate": {
+              "location": {
+                "biome": "reimaginingpotatoes:wasteland"
+              }
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:location"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.all_potatoed.description"
+    },
+    "frame": "challenge",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:gravtater"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.all_potatoed.title"
+    }
+  },
+  "requirements": [
+    [
+      "reimaginingpotatoes:fields"
+    ],
+    [
+      "reimaginingpotatoes:arboretum"
+    ],
+    [
+      "reimaginingpotatoes:hash"
+    ],
+    [
+      "reimaginingpotatoes:wasteland"
+    ],
+    [
+      "reimaginingpotatoes:corruption"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

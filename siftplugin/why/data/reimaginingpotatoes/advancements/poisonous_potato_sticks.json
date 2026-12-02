@@ -1,0 +1,39 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "poisonous_potato_sticks": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "reimaginingpotatoes:poisonous_potato_sticks"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.craft_poisonous_potato_sticks.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:poisonous_potato_sticks"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.craft_poisonous_potato_sticks.title"
+    }
+  },
+  "requirements": [
+    [
+      "poisonous_potato_sticks"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

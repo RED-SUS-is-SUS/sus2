@@ -1,0 +1,416 @@
+{
+  "mappings": {
+    "com/nine/reimaginingpotatoes/mixin/client/AbstractContainerMenuMixin": {
+      "doClick": "Lnet/minecraft/class_1703;method_30010(IILnet/minecraft/class_1713;Lnet/minecraft/class_1657;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/AbstractContainerScreenMixin": {
+      "render": "Lnet/minecraft/class_465;method_25394(Lnet/minecraft/class_332;IIF)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/BossHealthOverlayMixin": {
+      "render": "Lnet/minecraft/class_337;method_1796(Lnet/minecraft/class_332;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/CapeLayerMixin": {
+      "render": "Lnet/minecraft/class_972;method_4177(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_742;FFFFFF)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/ClientLevelMixin": {
+      "getCloudColor": "Lnet/minecraft/class_638;method_23785(F)Lnet/minecraft/class_243;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/ClientPacketListenerMixin": {
+      "Lnet/minecraft/network/protocol/PacketUtils;ensureRunningOnSameThread(Lnet/minecraft/network/protocol/Packet;Lnet/minecraft/network/PacketListener;Lnet/minecraft/util/thread/BlockableEventLoop;)V": "Lnet/minecraft/class_2600;method_11074(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;Lnet/minecraft/class_1255;)V",
+      "handleEntityEvent": "Lnet/minecraft/class_634;method_11148(Lnet/minecraft/class_2663;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/GuiMixin": {
+      "<init>": "Lnet/minecraft/class_329;<init>(Lnet/minecraft/class_310;Lnet/minecraft/class_918;)V",
+      "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_332;F)V",
+      "renderHotbar": "Lnet/minecraft/class_329;method_1759(FLnet/minecraft/class_332;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/LevelRendererMixin": {
+      "Lcom/mojang/blaze3d/systems/RenderSystem;setShaderTexture(ILnet/minecraft/resources/ResourceLocation;)V": "Lcom/mojang/blaze3d/systems/RenderSystem;setShaderTexture(ILnet/minecraft/class_2960;)V",
+      "renderSky": "Lnet/minecraft/class_761;method_3257(Lnet/minecraft/class_4587;Lorg/joml/Matrix4f;FLnet/minecraft/class_4184;ZLjava/lang/Runnable;)V",
+      "renderSnowAndRain": "Lnet/minecraft/class_761;method_22714(Lnet/minecraft/class_765;FDDD)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/LivingEntityRendererMixin": {
+      "getRenderType": "Lnet/minecraft/class_922;method_24302(Lnet/minecraft/class_1309;ZZZ)Lnet/minecraft/class_1921;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/SheepFurLayerMixin": {
+      "render*": "Lnet/minecraft/class_994;method_4198(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1472;FFFFFF)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/VillagerProfessionLayerMixin": {
+      "render*": "Lnet/minecraft/class_3885;method_17151(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1309;FFFFFF)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/client/WaterDropParticleMixin": {
+      "createParticle*": "Lnet/minecraft/class_740$class_741;method_3116(Lnet/minecraft/class_2400;Lnet/minecraft/class_638;DDDDDD)Lnet/minecraft/class_703;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/client/ClientLevelMixin": {
+      "Lnet/minecraft/util/profiling/ProfilerFiller;push(Ljava/lang/String;)V": "Lnet/minecraft/class_3695;method_15396(Ljava/lang/String;)V",
+      "tickEntities": "Lnet/minecraft/class_638;method_18116()V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/client/EntityCallbacksMixin": {
+      "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTickingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32127(Lnet/minecraft/class_1297;)V",
+      "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32130(Lnet/minecraft/class_1297;)V",
+      "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTrackingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32129(Lnet/minecraft/class_1297;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/client/LevelRendererMixin": {
+      "Lnet/minecraft/client/renderer/LevelRenderer;renderChunkLayer(Lnet/minecraft/client/renderer/RenderType;Lcom/mojang/blaze3d/vertex/PoseStack;DDDLorg/joml/Matrix4f;)V": "Lnet/minecraft/class_761;method_3251(Lnet/minecraft/class_1921;Lnet/minecraft/class_4587;DDDLorg/joml/Matrix4f;)V",
+      "renderLevel": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/ClientPacketListenerMixin": {
+      "Lnet/minecraft/world/entity/Entity;lerpTo(DDDFFIZ)V": "Lnet/minecraft/class_1297;method_5759(DDDFFIZ)V",
+      "handleAddEntity": "Lnet/minecraft/class_634;method_11112(Lnet/minecraft/class_2604;)V",
+      "handleMoveEntity": "Lnet/minecraft/class_634;method_11155(Lnet/minecraft/class_2684;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/EntityCallbacksMixin": {
+      "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_3218$class_5526;method_31437(Lnet/minecraft/class_1297;)V",
+      "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;onTrackingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_3218$class_5526;method_31436(Lnet/minecraft/class_1297;)V",
+      "onTickingStart": "Lnet/minecraft/class_3218$class_5526;method_31434(Lnet/minecraft/class_1297;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/EntityMixin": {
+      "baseTick": "Lnet/minecraft/class_1297;method_5670()V",
+      "getBlockStateOnLegacy": "Lnet/minecraft/class_1297;method_43261()Lnet/minecraft/class_2680;",
+      "load": "Lnet/minecraft/class_1297;method_5651(Lnet/minecraft/class_2487;)V",
+      "move": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V",
+      "saveWithoutId": "Lnet/minecraft/class_1297;method_5647(Lnet/minecraft/class_2487;)Lnet/minecraft/class_2487;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/PlayerMixin": {
+      "isAboveGround": "Lnet/minecraft/class_1657;method_30263()Z",
+      "maybeBackOffFromEdge": "Lnet/minecraft/class_1657;method_18796(Lnet/minecraft/class_243;Lnet/minecraft/class_1313;)Lnet/minecraft/class_243;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/ServerEntityMixin": {
+      "addPairing": "Lnet/minecraft/class_3231;method_18760(Lnet/minecraft/class_3222;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/grid/server/ServerLevelMixin": {
+      "Lnet/minecraft/util/profiling/ProfilerFiller;push(Ljava/lang/String;)V": "Lnet/minecraft/class_3695;method_15396(Ljava/lang/String;)V",
+      "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/quest/PlayerDataSaverMixin": {
+      "addAdditionalSaveData": "Lnet/minecraft/class_1657;method_5652(Lnet/minecraft/class_2487;)V",
+      "defineSynchedData": "Lnet/minecraft/class_1657;method_5693()V",
+      "jumpFromGround": "Lnet/minecraft/class_1657;method_6043()V",
+      "readAdditionalSaveData": "Lnet/minecraft/class_1657;method_5749(Lnet/minecraft/class_2487;)V",
+      "tick": "Lnet/minecraft/class_1657;method_5773()V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/AnvilMenuMixin": {
+      "onTake": "Lnet/minecraft/class_1706;method_24923(Lnet/minecraft/class_1657;Lnet/minecraft/class_1799;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ArmorStandMixin": {
+      "interactAt": "Lnet/minecraft/class_1531;method_5664(Lnet/minecraft/class_1657;Lnet/minecraft/class_243;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/AttachedStemBlockMixin": {
+      "mayPlaceOn": "Lnet/minecraft/class_2195;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/BushBlockMixin": {
+      "mayPlaceOn": "Lnet/minecraft/class_2261;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ComposterBlockMixin": {
+      "addItem": "Lnet/minecraft/class_3962;method_17756(Lnet/minecraft/class_1297;Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_1799;)Lnet/minecraft/class_2680;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/CropBlockMixin": {
+      "canSurvive": "Lnet/minecraft/class_2302;method_9558(Lnet/minecraft/class_2680;Lnet/minecraft/class_4538;Lnet/minecraft/class_2338;)Z",
+      "getGrowthSpeed": "Lnet/minecraft/class_2302;method_9830(Lnet/minecraft/class_2248;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)F",
+      "mayPlaceOn": "Lnet/minecraft/class_2302;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/EntityMixin": {
+      "Lnet/minecraft/world/entity/Entity;nextStep()F": "Lnet/minecraft/class_1297;method_5867()F",
+      "interact": "Lnet/minecraft/class_1297;method_5688(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+      "move": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/GiantMixin": {
+      "createAttributes": "Lnet/minecraft/class_1570;method_26914()Lnet/minecraft/class_5132$class_5133;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ItemEntityMixin": {
+      "hurt": "Lnet/minecraft/class_1542;method_5643(Lnet/minecraft/class_1282;F)Z",
+      "net/minecraft/world/level/block/Block.getFriction()F": "Lnet/minecraft/class_2248;method_9499()F",
+      "setUnderLavaMovement": "Lnet/minecraft/class_1542;method_24348()V",
+      "tick": "Lnet/minecraft/class_1542;method_5773()V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ItemMixin": {
+      "appendHoverText": "Lnet/minecraft/class_1792;method_7851(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Ljava/util/List;Lnet/minecraft/class_1836;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ItemStackMixin": {
+      "getTooltipLines": "Lnet/minecraft/class_1799;method_7950(Lnet/minecraft/class_1657;Lnet/minecraft/class_1836;)Ljava/util/List;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/LivingEntityMixin": {
+      "baseTick": "Lnet/minecraft/class_1309;method_5670()V",
+      "checkFallDamage": "Lnet/minecraft/class_1309;method_5623(DZLnet/minecraft/class_2680;Lnet/minecraft/class_2338;)V",
+      "die": "Lnet/minecraft/class_1309;method_6078(Lnet/minecraft/class_1282;)V",
+      "hurt": "Lnet/minecraft/class_1309;method_5643(Lnet/minecraft/class_1282;F)Z",
+      "onBelowWorld": "Lnet/minecraft/class_1309;method_5825()V",
+      "onClimbable": "Lnet/minecraft/class_1309;method_6101()Z",
+      "onEquipItem": "Lnet/minecraft/class_1309;method_6116(Lnet/minecraft/class_1304;Lnet/minecraft/class_1799;Lnet/minecraft/class_1799;)V",
+      "travel": "Lnet/minecraft/class_1309;method_6091(Lnet/minecraft/class_243;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/MobMixin": {
+      "doHurtTarget": "Lnet/minecraft/class_1308;method_6121(Lnet/minecraft/class_1297;)Z",
+      "registerGoals": "Lnet/minecraft/class_1308;method_5959()V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/PlayerMixin": {
+      "Lnet/minecraft/world/entity/player/Player;attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_1657;method_7324(Lnet/minecraft/class_1297;)V",
+      "aiStep": "Lnet/minecraft/class_1657;method_6007()V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ResultSlotMixin": {
+      "onTake": "Lnet/minecraft/class_1734;method_7667(Lnet/minecraft/class_1657;Lnet/minecraft/class_1799;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ServerGamePacketListenerImplMixin": {
+      "handleChat": "Lnet/minecraft/class_3244;method_12048(Lnet/minecraft/class_2797;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ServerLevelMixin": {
+      "Lnet/minecraft/world/level/storage/WritableLevelData;getDayTime()J": "Lnet/minecraft/class_5269;method_217()J",
+      "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/ServerPlayerMixin": {
+      "Lnet/minecraft/server/level/ServerPlayer;drop(Lnet/minecraft/world/item/ItemStack;ZZ)Lnet/minecraft/world/entity/item/ItemEntity;": "Lnet/minecraft/class_3222;method_7329(Lnet/minecraft/class_1799;ZZ)Lnet/minecraft/class_1542;",
+      "die": "Lnet/minecraft/class_3222;method_6078(Lnet/minecraft/class_1282;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/SheepMixin": {
+      "mobInteract": "Lnet/minecraft/class_1472;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+      "shear": "Lnet/minecraft/class_1472;method_6636(Lnet/minecraft/class_3419;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/SlotMixin": {
+      "isHighlightable": "Lnet/minecraft/class_1735;method_51306()Z"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/SpreadingSnowyDirtBlockMixin": {
+      "randomTick": "Lnet/minecraft/class_2500;method_9514(Lnet/minecraft/class_2680;Lnet/minecraft/class_3218;Lnet/minecraft/class_2338;Lnet/minecraft/class_5819;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/TrunkPlacerMixin": {
+      "setDirtAt": "Lnet/minecraft/class_5141;method_27400(Lnet/minecraft/class_3746;Ljava/util/function/BiConsumer;Lnet/minecraft/class_5819;Lnet/minecraft/class_2338;Lnet/minecraft/class_4643;)V"
+    },
+    "com/nine/reimaginingpotatoes/mixin/server/WorldOptionsMixin": {
+      "generateBonusChest": "Lnet/minecraft/class_5285;method_28030()Z"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/DyedArmorForEmeraldsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4160;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/EmeraldForItemsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4161;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/EmeraldsForVillagerTypeItemMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4162;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/EnchantBookForEmeraldsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_1648;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/EnchantedItemForEmeraldsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4163;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/ItemsAndEmeraldsToItemsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4164;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/SuspiciousStewForEmeraldMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4166;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/TippedArrowForItemsAndEmeraldsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_4167;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    },
+    "com/nine/reimaginingpotatoes/mixin/villager/TreasureMapForEmeraldsMixin": {
+      "getOffer": "Lnet/minecraft/class_3853$class_1654;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+    }
+  },
+  "data": {
+    "named:intermediary": {
+      "com/nine/reimaginingpotatoes/mixin/client/AbstractContainerMenuMixin": {
+        "doClick": "Lnet/minecraft/class_1703;method_30010(IILnet/minecraft/class_1713;Lnet/minecraft/class_1657;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/AbstractContainerScreenMixin": {
+        "render": "Lnet/minecraft/class_465;method_25394(Lnet/minecraft/class_332;IIF)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/BossHealthOverlayMixin": {
+        "render": "Lnet/minecraft/class_337;method_1796(Lnet/minecraft/class_332;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/CapeLayerMixin": {
+        "render": "Lnet/minecraft/class_972;method_4177(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_742;FFFFFF)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/ClientLevelMixin": {
+        "getCloudColor": "Lnet/minecraft/class_638;method_23785(F)Lnet/minecraft/class_243;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/ClientPacketListenerMixin": {
+        "Lnet/minecraft/network/protocol/PacketUtils;ensureRunningOnSameThread(Lnet/minecraft/network/protocol/Packet;Lnet/minecraft/network/PacketListener;Lnet/minecraft/util/thread/BlockableEventLoop;)V": "Lnet/minecraft/class_2600;method_11074(Lnet/minecraft/class_2596;Lnet/minecraft/class_2547;Lnet/minecraft/class_1255;)V",
+        "handleEntityEvent": "Lnet/minecraft/class_634;method_11148(Lnet/minecraft/class_2663;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/GuiMixin": {
+        "<init>": "Lnet/minecraft/class_329;<init>(Lnet/minecraft/class_310;Lnet/minecraft/class_918;)V",
+        "render": "Lnet/minecraft/class_329;method_1753(Lnet/minecraft/class_332;F)V",
+        "renderHotbar": "Lnet/minecraft/class_329;method_1759(FLnet/minecraft/class_332;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/LevelRendererMixin": {
+        "Lcom/mojang/blaze3d/systems/RenderSystem;setShaderTexture(ILnet/minecraft/resources/ResourceLocation;)V": "Lcom/mojang/blaze3d/systems/RenderSystem;setShaderTexture(ILnet/minecraft/class_2960;)V",
+        "renderSky": "Lnet/minecraft/class_761;method_3257(Lnet/minecraft/class_4587;Lorg/joml/Matrix4f;FLnet/minecraft/class_4184;ZLjava/lang/Runnable;)V",
+        "renderSnowAndRain": "Lnet/minecraft/class_761;method_22714(Lnet/minecraft/class_765;FDDD)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/LivingEntityRendererMixin": {
+        "getRenderType": "Lnet/minecraft/class_922;method_24302(Lnet/minecraft/class_1309;ZZZ)Lnet/minecraft/class_1921;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/SheepFurLayerMixin": {
+        "render*": "Lnet/minecraft/class_994;method_4198(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1472;FFFFFF)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/VillagerProfessionLayerMixin": {
+        "render*": "Lnet/minecraft/class_3885;method_17151(Lnet/minecraft/class_4587;Lnet/minecraft/class_4597;ILnet/minecraft/class_1309;FFFFFF)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/client/WaterDropParticleMixin": {
+        "createParticle*": "Lnet/minecraft/class_740$class_741;method_3116(Lnet/minecraft/class_2400;Lnet/minecraft/class_638;DDDDDD)Lnet/minecraft/class_703;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/client/ClientLevelMixin": {
+        "Lnet/minecraft/util/profiling/ProfilerFiller;push(Ljava/lang/String;)V": "Lnet/minecraft/class_3695;method_15396(Ljava/lang/String;)V",
+        "tickEntities": "Lnet/minecraft/class_638;method_18116()V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/client/EntityCallbacksMixin": {
+        "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTickingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32127(Lnet/minecraft/class_1297;)V",
+        "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32130(Lnet/minecraft/class_1297;)V",
+        "Lnet/minecraft/client/multiplayer/ClientLevel$EntityCallbacks;onTrackingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_638$class_5612;method_32129(Lnet/minecraft/class_1297;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/client/LevelRendererMixin": {
+        "Lnet/minecraft/client/renderer/LevelRenderer;renderChunkLayer(Lnet/minecraft/client/renderer/RenderType;Lcom/mojang/blaze3d/vertex/PoseStack;DDDLorg/joml/Matrix4f;)V": "Lnet/minecraft/class_761;method_3251(Lnet/minecraft/class_1921;Lnet/minecraft/class_4587;DDDLorg/joml/Matrix4f;)V",
+        "renderLevel": "Lnet/minecraft/class_761;method_22710(Lnet/minecraft/class_4587;FJZLnet/minecraft/class_4184;Lnet/minecraft/class_757;Lnet/minecraft/class_765;Lorg/joml/Matrix4f;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/ClientPacketListenerMixin": {
+        "Lnet/minecraft/world/entity/Entity;lerpTo(DDDFFIZ)V": "Lnet/minecraft/class_1297;method_5759(DDDFFIZ)V",
+        "handleAddEntity": "Lnet/minecraft/class_634;method_11112(Lnet/minecraft/class_2604;)V",
+        "handleMoveEntity": "Lnet/minecraft/class_634;method_11155(Lnet/minecraft/class_2684;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/EntityCallbacksMixin": {
+        "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;onTrackingEnd(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_3218$class_5526;method_31437(Lnet/minecraft/class_1297;)V",
+        "Lnet/minecraft/server/level/ServerLevel$EntityCallbacks;onTrackingStart(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_3218$class_5526;method_31436(Lnet/minecraft/class_1297;)V",
+        "onTickingStart": "Lnet/minecraft/class_3218$class_5526;method_31434(Lnet/minecraft/class_1297;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/EntityMixin": {
+        "baseTick": "Lnet/minecraft/class_1297;method_5670()V",
+        "getBlockStateOnLegacy": "Lnet/minecraft/class_1297;method_43261()Lnet/minecraft/class_2680;",
+        "load": "Lnet/minecraft/class_1297;method_5651(Lnet/minecraft/class_2487;)V",
+        "move": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V",
+        "saveWithoutId": "Lnet/minecraft/class_1297;method_5647(Lnet/minecraft/class_2487;)Lnet/minecraft/class_2487;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/PlayerMixin": {
+        "isAboveGround": "Lnet/minecraft/class_1657;method_30263()Z",
+        "maybeBackOffFromEdge": "Lnet/minecraft/class_1657;method_18796(Lnet/minecraft/class_243;Lnet/minecraft/class_1313;)Lnet/minecraft/class_243;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/ServerEntityMixin": {
+        "addPairing": "Lnet/minecraft/class_3231;method_18760(Lnet/minecraft/class_3222;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/grid/server/ServerLevelMixin": {
+        "Lnet/minecraft/util/profiling/ProfilerFiller;push(Ljava/lang/String;)V": "Lnet/minecraft/class_3695;method_15396(Ljava/lang/String;)V",
+        "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/quest/PlayerDataSaverMixin": {
+        "addAdditionalSaveData": "Lnet/minecraft/class_1657;method_5652(Lnet/minecraft/class_2487;)V",
+        "defineSynchedData": "Lnet/minecraft/class_1657;method_5693()V",
+        "jumpFromGround": "Lnet/minecraft/class_1657;method_6043()V",
+        "readAdditionalSaveData": "Lnet/minecraft/class_1657;method_5749(Lnet/minecraft/class_2487;)V",
+        "tick": "Lnet/minecraft/class_1657;method_5773()V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/AnvilMenuMixin": {
+        "onTake": "Lnet/minecraft/class_1706;method_24923(Lnet/minecraft/class_1657;Lnet/minecraft/class_1799;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ArmorStandMixin": {
+        "interactAt": "Lnet/minecraft/class_1531;method_5664(Lnet/minecraft/class_1657;Lnet/minecraft/class_243;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/AttachedStemBlockMixin": {
+        "mayPlaceOn": "Lnet/minecraft/class_2195;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/BushBlockMixin": {
+        "mayPlaceOn": "Lnet/minecraft/class_2261;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ComposterBlockMixin": {
+        "addItem": "Lnet/minecraft/class_3962;method_17756(Lnet/minecraft/class_1297;Lnet/minecraft/class_2680;Lnet/minecraft/class_1936;Lnet/minecraft/class_2338;Lnet/minecraft/class_1799;)Lnet/minecraft/class_2680;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/CropBlockMixin": {
+        "canSurvive": "Lnet/minecraft/class_2302;method_9558(Lnet/minecraft/class_2680;Lnet/minecraft/class_4538;Lnet/minecraft/class_2338;)Z",
+        "getGrowthSpeed": "Lnet/minecraft/class_2302;method_9830(Lnet/minecraft/class_2248;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)F",
+        "mayPlaceOn": "Lnet/minecraft/class_2302;method_9695(Lnet/minecraft/class_2680;Lnet/minecraft/class_1922;Lnet/minecraft/class_2338;)Z"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/EntityMixin": {
+        "Lnet/minecraft/world/entity/Entity;nextStep()F": "Lnet/minecraft/class_1297;method_5867()F",
+        "interact": "Lnet/minecraft/class_1297;method_5688(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+        "move": "Lnet/minecraft/class_1297;method_5784(Lnet/minecraft/class_1313;Lnet/minecraft/class_243;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/GiantMixin": {
+        "createAttributes": "Lnet/minecraft/class_1570;method_26914()Lnet/minecraft/class_5132$class_5133;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ItemEntityMixin": {
+        "hurt": "Lnet/minecraft/class_1542;method_5643(Lnet/minecraft/class_1282;F)Z",
+        "net/minecraft/world/level/block/Block.getFriction()F": "Lnet/minecraft/class_2248;method_9499()F",
+        "setUnderLavaMovement": "Lnet/minecraft/class_1542;method_24348()V",
+        "tick": "Lnet/minecraft/class_1542;method_5773()V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ItemMixin": {
+        "appendHoverText": "Lnet/minecraft/class_1792;method_7851(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Ljava/util/List;Lnet/minecraft/class_1836;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ItemStackMixin": {
+        "getTooltipLines": "Lnet/minecraft/class_1799;method_7950(Lnet/minecraft/class_1657;Lnet/minecraft/class_1836;)Ljava/util/List;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/LivingEntityMixin": {
+        "baseTick": "Lnet/minecraft/class_1309;method_5670()V",
+        "checkFallDamage": "Lnet/minecraft/class_1309;method_5623(DZLnet/minecraft/class_2680;Lnet/minecraft/class_2338;)V",
+        "die": "Lnet/minecraft/class_1309;method_6078(Lnet/minecraft/class_1282;)V",
+        "hurt": "Lnet/minecraft/class_1309;method_5643(Lnet/minecraft/class_1282;F)Z",
+        "onBelowWorld": "Lnet/minecraft/class_1309;method_5825()V",
+        "onClimbable": "Lnet/minecraft/class_1309;method_6101()Z",
+        "onEquipItem": "Lnet/minecraft/class_1309;method_6116(Lnet/minecraft/class_1304;Lnet/minecraft/class_1799;Lnet/minecraft/class_1799;)V",
+        "travel": "Lnet/minecraft/class_1309;method_6091(Lnet/minecraft/class_243;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/MobMixin": {
+        "doHurtTarget": "Lnet/minecraft/class_1308;method_6121(Lnet/minecraft/class_1297;)Z",
+        "registerGoals": "Lnet/minecraft/class_1308;method_5959()V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/PlayerMixin": {
+        "Lnet/minecraft/world/entity/player/Player;attack(Lnet/minecraft/world/entity/Entity;)V": "Lnet/minecraft/class_1657;method_7324(Lnet/minecraft/class_1297;)V",
+        "aiStep": "Lnet/minecraft/class_1657;method_6007()V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ResultSlotMixin": {
+        "onTake": "Lnet/minecraft/class_1734;method_7667(Lnet/minecraft/class_1657;Lnet/minecraft/class_1799;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ServerGamePacketListenerImplMixin": {
+        "handleChat": "Lnet/minecraft/class_3244;method_12048(Lnet/minecraft/class_2797;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ServerLevelMixin": {
+        "Lnet/minecraft/world/level/storage/WritableLevelData;getDayTime()J": "Lnet/minecraft/class_5269;method_217()J",
+        "tick": "Lnet/minecraft/class_3218;method_18765(Ljava/util/function/BooleanSupplier;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/ServerPlayerMixin": {
+        "Lnet/minecraft/server/level/ServerPlayer;drop(Lnet/minecraft/world/item/ItemStack;ZZ)Lnet/minecraft/world/entity/item/ItemEntity;": "Lnet/minecraft/class_3222;method_7329(Lnet/minecraft/class_1799;ZZ)Lnet/minecraft/class_1542;",
+        "die": "Lnet/minecraft/class_3222;method_6078(Lnet/minecraft/class_1282;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/SheepMixin": {
+        "mobInteract": "Lnet/minecraft/class_1472;method_5992(Lnet/minecraft/class_1657;Lnet/minecraft/class_1268;)Lnet/minecraft/class_1269;",
+        "shear": "Lnet/minecraft/class_1472;method_6636(Lnet/minecraft/class_3419;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/SlotMixin": {
+        "isHighlightable": "Lnet/minecraft/class_1735;method_51306()Z"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/SpreadingSnowyDirtBlockMixin": {
+        "randomTick": "Lnet/minecraft/class_2500;method_9514(Lnet/minecraft/class_2680;Lnet/minecraft/class_3218;Lnet/minecraft/class_2338;Lnet/minecraft/class_5819;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/TrunkPlacerMixin": {
+        "setDirtAt": "Lnet/minecraft/class_5141;method_27400(Lnet/minecraft/class_3746;Ljava/util/function/BiConsumer;Lnet/minecraft/class_5819;Lnet/minecraft/class_2338;Lnet/minecraft/class_4643;)V"
+      },
+      "com/nine/reimaginingpotatoes/mixin/server/WorldOptionsMixin": {
+        "generateBonusChest": "Lnet/minecraft/class_5285;method_28030()Z"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/DyedArmorForEmeraldsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4160;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/EmeraldForItemsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4161;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/EmeraldsForVillagerTypeItemMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4162;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/EnchantBookForEmeraldsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_1648;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/EnchantedItemForEmeraldsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4163;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/ItemsAndEmeraldsToItemsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4164;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/SuspiciousStewForEmeraldMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4166;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/TippedArrowForItemsAndEmeraldsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_4167;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      },
+      "com/nine/reimaginingpotatoes/mixin/villager/TreasureMapForEmeraldsMixin": {
+        "getOffer": "Lnet/minecraft/class_3853$class_1654;method_7246(Lnet/minecraft/class_1297;Lnet/minecraft/class_5819;)Lnet/minecraft/class_1914;"
+      }
+    }
+  }
+}

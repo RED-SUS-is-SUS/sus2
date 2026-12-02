@@ -1,0 +1,392 @@
+info:
+  namespace: poisonouspotato
+
+items:
+  blubby_berries:
+    name: "Blubby Berries"
+    material: SWEET_BERRIES
+    max_stack_size: 64
+    graphics:
+      texture: item/blubby_berries
+
+  charoite:
+    name: "Charoite"
+    material: AMETHYST_SHARD
+    max_stack_size: 64
+    graphics:
+      texture: item/charoite
+
+  echo_shard:
+    name: "Echo Shard"
+    material: ECHO_SHARD
+    max_stack_size: 64
+    graphics:
+      texture: item/echo_shard
+
+  fossil_fragment:
+    name: "Fossil Fragment"
+    material: BONE
+    max_stack_size: 64
+    graphics:
+      texture: item/fossil_fragment
+
+  hash_browns:
+    name: "Hash Browns"
+    material: BAKED_POTATO
+    max_stack_size: 64
+    graphics:
+      texture: item/hash_browns
+
+  ichor_bottle:
+    name: "Ichor Bottle"
+    material: HONEY_BOTTLE
+    max_stack_size: 64
+    graphics:
+      texture: item/ichor_bottle
+
+  ichor_bucket:
+    name: "Ichor Bucket"
+    material: WATER_BUCKET
+    max_stack_size: 1
+    graphics:
+      texture: item/ichor_bucket
+
+  ichor_snowball:
+    name: "Ichor Snowball"
+    material: SNOWBALL
+    max_stack_size: 64
+    graphics:
+      texture: item/ichor_snowball
+
+  lukes_moms_leftovers:
+    name: "Lukes Moms Leftovers"
+    material: PUMPKIN_PIE
+    max_stack_size: 64
+    graphics:
+      texture: item/lukes_moms_leftovers
+
+  mcdonalds_burger:
+    name: "Mcdonalds Burger"
+    material: COOKED_BEEF
+    max_stack_size: 64
+    graphics:
+      texture: item/mcdonalds_burger
+
+  mega_spud_heart:
+    name: "Mega Spud Heart"
+    material: NETHER_STAR
+    max_stack_size: 64
+    graphics:
+      texture: item/mega_spud_heart
+
+  monarch_membrane:
+    name: "Monarch Membrane"
+    material: PHANTOM_MEMBRANE
+    max_stack_size: 64
+    graphics:
+      texture: item/monarch_membrane
+
+  monarch_template:
+    name: "Monarch Template"
+    material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+    max_stack_size: 1
+    graphics:
+      texture: item/monarch_template
+
+  nuzzle_wool_black:
+    name: "Black"
+    material: BLACK_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_black
+
+  nuzzle_wool_brown:
+    name: "Brown"
+    material: BROWN_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_brown
+
+  nuzzle_wool_cyan:
+    name: "Cyan"
+    material: CYAN_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_cyan
+
+  nuzzle_wool_gray:
+    name: "Gray"
+    material: GRAY_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_gray
+
+  nuzzle_wool_green:
+    name: "Green"
+    material: GREEN_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_green
+
+  nuzzle_wool_light_blue:
+    name: "Light Blue"
+    material: LIGHT_BLUE_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_light_blue
+
+  nuzzle_wool_light_gray:
+    name: "Light Gray"
+    material: LIGHT_GRAY_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_light_gray
+
+  nuzzle_wool_lime:
+    name: "Lime"
+    material: LIME_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_lime
+
+  nuzzle_wool_magenta:
+    name: "Magenta"
+    material: MAGENTA_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_magenta
+
+  nuzzle_wool_orange:
+    name: "Orange"
+    material: ORANGE_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_orange
+
+  nuzzle_wool_pink:
+    name: "Pink"
+    material: PINK_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_pink
+
+  nuzzle_wool_purple:
+    name: "Purple"
+    material: PURPLE_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_purple
+
+  nuzzle_wool_red:
+    name: "Red"
+    material: RED_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_red
+
+  nuzzle_wool_white:
+    name: "White"
+    material: WHITE_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_white
+
+  nuzzle_wool_yellow:
+    name: "Yellow"
+    material: YELLOW_WOOL
+    max_stack_size: 64
+    graphics:
+      texture: item/nuzzle_wool_yellow
+
+  overgrown_willow_boat:
+    name: "Overgrown Willow Boat"
+    material: MANGROVE_BOAT
+    max_stack_size: 1
+    graphics:
+      texture: item/overgrown_willow_boat
+
+  overgrown_willow_chest_boat:
+    name: "Overgrown Willow Chest Boat"
+    material: MANGROVE_CHEST_BOAT
+    max_stack_size: 1
+    graphics:
+      texture: item/overgrown_willow_chest_boat
+
+  poisonous_mashed_potato:
+    name: "Poisonous Mashed Potato"
+    material: POTATO
+    max_stack_size: 64
+    graphics:
+      texture: item/poisonous_mashed_potato
+
+  poisonous_potato_oil:
+    name: "Poisonous Oil"
+    material: HONEY_BOTTLE
+    max_stack_size: 64
+    graphics:
+      texture: item/poisonous_potato_oil
+
+  potato_eye:
+    name: "Eye"
+    material: ENDER_EYE
+    max_stack_size: 1
+    graphics:
+      texture: item/potato_eye
+
+  potato_fries:
+    name: "Fries"
+    material: BAKED_POTATO
+    max_stack_size: 64
+    graphics:
+      texture: item/potato_fries
+
+  potato_fruit:
+    name: "Fruit"
+    material: GLOW_BERRIES
+    max_stack_size: 64
+    graphics:
+      texture: item/potato_fruit
+
+  potato_oil:
+    name: "Oil"
+    material: HONEY_BOTTLE
+    max_stack_size: 64
+    graphics:
+      texture: item/potato_oil
+
+  potato_peeler:
+    name: "Peeler"
+    material: IRON_HOE
+    max_stack_size: 1
+    graphics:
+      texture: item/potato_peeler
+
+  raw_nuzzle_meat:
+    name: "Raw Nuzzle Meat"
+    material: MUTTON
+    max_stack_size: 64
+    graphics:
+      texture: item/raw_nuzzle_meat
+
+  raw_sifter_meat:
+    name: "Raw Sifter Meat"
+    material: RABBIT
+    max_stack_size: 64
+    graphics:
+      texture: item/raw_sifter_meat
+
+  raw_slabber_meat:
+    name: "Raw Slabber Meat"
+    material: PORKCHOP
+    max_stack_size: 64
+    graphics:
+      texture: item/raw_slabber_meat
+
+  rift_disc:
+    name: "Rift Disc"
+    material: MUSIC_DISC_OTHERSIDE
+    max_stack_size: 1
+    graphics:
+      texture: item/rift_disc
+    jukebox_disc:
+      song: poisonouspotato:rift
+
+  sculkflower:
+    name: "Sculkflower"
+    material: WITHER_ROSE
+    max_stack_size: 64
+    graphics:
+      texture: item/sculkflower
+
+  sift_compass:
+    name: "Sift Compass"
+    material: COMPASS
+    max_stack_size: 1
+    graphics:
+      texture: item/sift_compass
+
+  sift_core:
+    name: "Sift Core"
+    material: HEART_OF_THE_SEA
+    max_stack_size: 64
+    graphics:
+      texture: item/sift_core
+
+  sift_shake:
+    name: "Sift Shake"
+    material: HONEY_BOTTLE
+    max_stack_size: 64
+    graphics:
+      texture: item/sift_shake
+
+  sift_shard:
+    name: "Sift Shard"
+    material: AMETHYST_SHARD
+    max_stack_size: 64
+    graphics:
+      texture: item/sift_shard
+
+  sifter_cap:
+    name: "Sifter Cap"
+    material: LEATHER_HELMET
+    max_stack_size: 1
+    graphics:
+      texture: item/sifter_cap
+
+  sifter_hide:
+    name: "Sifter Hide"
+    material: RABBIT_HIDE
+    max_stack_size: 64
+    graphics:
+      texture: item/sifter_hide
+
+  siftite_ingot:
+    name: "Siftite Ingot"
+    material: NETHERITE_INGOT
+    max_stack_size: 64
+    graphics:
+      texture: item/siftite_ingot
+
+  siftite_nugget:
+    name: "Siftite Nugget"
+    material: GOLD_NUGGET
+    max_stack_size: 64
+    graphics:
+      texture: item/siftite_nugget
+
+  siftite_template:
+    name: "Siftite Template"
+    material: NETHERITE_UPGRADE_SMITHING_TEMPLATE
+    max_stack_size: 1
+    graphics:
+      texture: item/siftite_template
+
+  soul_absorption_1:
+    name: "Soul Absorption 1"
+    material: ENCHANTED_BOOK
+    max_stack_size: 64
+    graphics:
+      texture: item/soul_absorption_1
+
+  soul_absorption_2:
+    name: "Soul Absorption 2"
+    material: ENCHANTED_BOOK
+    max_stack_size: 64
+    graphics:
+      texture: item/soul_absorption_2
+
+  soul_block:
+    name: "Soul Block"
+    material: SOUL_SOIL
+    max_stack_size: 64
+    graphics:
+      texture: item/soul_block
+
+  wellspring_disc:
+    name: "Wellspring Disc"
+    material: MUSIC_DISC_5
+    max_stack_size: 1
+    graphics:
+      texture: item/wellspring_disc
+    jukebox_disc:
+      song: poisonouspotato:wellspring

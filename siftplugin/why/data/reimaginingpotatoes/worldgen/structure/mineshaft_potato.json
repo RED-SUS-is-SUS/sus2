@@ -1,0 +1,7 @@
+{
+  "type": "reimaginingpotatoes:potato_mineshaft",
+  "biomes": "#reimaginingpotatoes:is_potato",
+  "mineshaft_type": "potato",
+  "spawn_overrides": {},
+  "step": "underground_structures"
+}

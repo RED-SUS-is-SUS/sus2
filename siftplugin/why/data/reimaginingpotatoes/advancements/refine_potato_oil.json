@@ -1,0 +1,32 @@
+{
+  "parent": "reimaginingpotatoes:root",
+  "criteria": {
+    "refine_potato_oil": {
+      "conditions": {},
+      "trigger": "reimaginingpotatoes:potato_refined"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "background": "reimaginingpotatoes:textures/gui/advancements/backgrounds/potato.png",
+    "description": {
+      "translate": "advancements.potato.get_oily.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "item": "reimaginingpotatoes:potato_oil",
+      "nbt": "{Potion:\"minecraft:water\"}"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.potato.get_oily.title"
+    }
+  },
+  "requirements": [
+    [
+      "refine_potato_oil"
+    ]
+  ],
+  "sends_telemetry_event": true
+}

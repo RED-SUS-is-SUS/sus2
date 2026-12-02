@@ -1,0 +1,21 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "reimaginingpotatoes:block/terredepomme"
+      },
+      {
+        "model": "reimaginingpotatoes:block/terredepomme",
+        "y": 90
+      },
+      {
+        "model": "reimaginingpotatoes:block/terredepomme",
+        "y": 180
+      },
+      {
+        "model": "reimaginingpotatoes:block/terredepomme",
+        "y": 270
+      }
+    ]
+  }
+}
